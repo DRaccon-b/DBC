@@ -139,16 +139,7 @@ def main():
         return False
 
     # Nutzer: innen (Arena und Tribuene) keine Objekte - Kampfarena abgeschottet, Tribuene frei begehbar
-    # Nutzer: zwei senkrechte Fussballtore links und rechts (Spielfeld waagerecht), Torbreite nord-sued, Oeffnung zur
-    # Mitte, gespiegelt an der Achse; senkrecht mittig auf der Querachse der Arena, eine Kachel Abstand zum Rand
-    links = min(x for x in range(cols) if cls[CY][x] == 'a')
-    th = 108
-    fy = CY * T + th // 2 - 1
-    cx_w = (links + 1) * T + 20
-    setze('fussballtor', cx_w, fy, {'fest_pos': True, 'nur_kontakt': True, 'ebene': 0}, False, pruefen=False)
-    setze('fussballtor', 2 * achse - cx_w, fy, {'fest_pos': True, 'nur_kontakt': True, 'ebene': 0}, True, pruefen=False)
-    for o in objekte[-2:]:
-        o['ebene'] = 1
+    # Nutzer: Fussballtore wieder entfernt - Arena bleibt leer
     # Nutzer: auch aussen keine Objekte (Fackeln, Saeulen, Brunnen usw. entfernt) - nur der Palmenguertel
 
     # ---------------- Baumguertel (Wiese 'n' am Rand): dicht, nicht begehbar, Luecken mit Bueschen
