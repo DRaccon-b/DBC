@@ -203,6 +203,8 @@ def bauen(frame=None, speichern=True):
         gesperrt = lvl.copy()
         nk = np.kron(np.array([[c == 'n' for c in z] for z in cls]), np.ones((T, T), bool))
         gesperrt[nk] = 9                                              # Baumguertel nicht begehbar
+        zk = np.kron(np.array([[c == 'z' for c in z] for z in cls]), np.ones((T, T), bool))
+        gesperrt[zk & (hp_px == 0)] = 9                               # Nutzer: Platz aussen nur Kulisse (nicht erreichbar)
         np.save(os.path.join(KARTE, 'pixelhoehe.npy'), gesperrt)
         np.save(os.path.join(KARTE, 'wand.npy'), np.packbits(wand))
         np.save(os.path.join(KARTE, 'wasser.npy'), np.packbits(np.zeros((Hp, Wp), bool)))
