@@ -60,7 +60,7 @@ def raster(img):
     feld = ((yy // T + xx // T) % 2).astype(bool)
     a = np.zeros((h, w, 4), np.uint8)
     a[..., 3] = 255
-    a[~feld, :3] = (196, 222, 240)                                  # hellblau
+    a[~feld, :3] = (150, 192, 228)                                  # blau, dunkler (Nutzer: mehr Kontrast)
     a[feld, :3] = (216, 216, 220)                                   # hellgrau
     g = Image.fromarray(a)
     g.alpha_composite(img.convert('RGBA'))
