@@ -53,13 +53,18 @@ def name_von(karte):
 
 
 def raster(img):
-    """Ansicht wie vorschau_raster.png, aber in Originalgroesse: dunkler Grund, jede 16. Linie abgedunkelt."""
-    g = Image.new('RGBA', img.size, (40, 44, 52, 255))
+    """Ansicht in Originalgroesse (Nutzer): Hintergrund als 16x16-Schachbrett hellblau/hellgrau, die Objekte liegen
+    darueber - keine Rasterlinien auf den Objekten."""
+    w, h = img.size
+    yy, xx = np.mgrid[0:h, 0:w]
+    feld = ((yy // T + xx // T) % 2).astype(bool)
+    a = np.zeros((h, w, 4), np.uint8)
+    a[..., 3] = 255
+    a[~feld, :3] = (196, 222, 240)                                  # hellblau
+    a[feld, :3] = (216, 216, 220)                                   # hellgrau
+    g = Image.fromarray(a)
     g.alpha_composite(img.convert('RGBA'))
-    a = np.array(g)
-    a[::T, :, :3] = (a[::T, :, :3] * 0.6 + 40).astype(np.uint8)
-    a[:, ::T, :3] = (a[:, ::T, :3] * 0.6 + 40).astype(np.uint8)
-    return Image.fromarray(a).convert('RGB')
+    return g.convert('RGB')
 
 
 def quelle(karte):
