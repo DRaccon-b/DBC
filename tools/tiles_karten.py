@@ -1,6 +1,7 @@
 """Tiles aller fertigen Karten je Karte in einem Ordner, Originalgroesse am 16x16-Raster -> maps/tiles_karten/ + ZIPs
 
-  python3 tools/tiles_karten.py
+  python3 tools/tiles_karten.py            (alles)
+  python3 tools/tiles_karten.py objekte    (Nutzer: nur die Objekte -> maps/objekte_karten/ + objekte_karten_teilN.zip)
 
 Nutzer: "alle Tiles in Originalgroesse auf einem 16x16-Raster sauber angeordnet, so wie vorschau_raster.png" - je Karte:
   objekte.png                 alle Objekte (jede Variante einmal) im eigenen Kachelblock, transparent, Originalgroesse
@@ -80,6 +81,14 @@ def quelle(karte):
 
 
 def main():
+    global OUT
+    nur_obj = 'objekte' in sys.argv[1:]
+    praefix = 'objekte_karten' if nur_obj else 'tiles_karten'
+    OUT = os.path.join(MAPS, praefix)
+    if nur_obj:
+        for k in [k for k in DATEIEN if not k.startswith('objekte')]:
+            DATEIEN.pop(k)
+        ORDNER.pop('boden_animiert_frames', None)
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
@@ -101,8 +110,12 @@ def main():
                 open(os.path.join(d, teile[1]), 'wb').write(data)
             elif rel in DATEIEN:
                 open(os.path.join(ziel, DATEIEN[rel]), 'wb').write(data)
-            elif rel.endswith('.tmx'):
+            elif rel.endswith('.tmx') and not nur_obj:
                 open(os.path.join(ziel, rel), 'wb').write(data)
+        if not os.path.exists(os.path.join(ziel, 'objekte.png')):
+            shutil.rmtree(ziel)
+            print('  ohne Objekte:', karte)
+            continue
         for n in ('objekte', 'boden'):
             p = os.path.join(ziel, n + '.png')
             if os.path.exists(p):
@@ -116,7 +129,7 @@ def main():
               '`*_frames/`). `objekte.json` nennt fuer jedes Objekt Platz, Groesse und Animation.', '', '| Karte | Name | Ordner |',
               '|---|---|---|'] + ['| %s | %s | `%s` |' % f for f in fertig]
     open(os.path.join(OUT, 'README.md'), 'w').write('\n'.join(zeilen) + '\n')
-    for alt in glob.glob(os.path.join(MAPS, 'tiles_karten_teil*.zip')):
+    for alt in glob.glob(os.path.join(MAPS, praefix + '_teil*.zip')):
         os.remove(alt)
     # ganze Karten-Ordner auf ZIPs unter GRENZE verteilen (komprimierte Groesse wird mitgezaehlt)
     teil, z, groesse = 0, None, 0
@@ -127,15 +140,15 @@ def main():
             if z:
                 z.close()
             teil += 1
-            z = zipfile.ZipFile(os.path.join(MAPS, 'tiles_karten_teil%d.zip' % teil), 'w', zipfile.ZIP_DEFLATED)
-            z.write(os.path.join(OUT, 'README.md'), 'tiles_karten/README.md')
+            z = zipfile.ZipFile(os.path.join(MAPS, praefix + '_teil%d.zip' % teil), 'w', zipfile.ZIP_DEFLATED)
+            z.write(os.path.join(OUT, 'README.md'), praefix + '/README.md')
             groesse = 0
         for f in dateien:
             if os.path.isfile(f):
-                z.write(f, os.path.join('tiles_karten', os.path.relpath(f, OUT)))
+                z.write(f, os.path.join(praefix, os.path.relpath(f, OUT)))
         groesse += roh
     z.close()
-    for p in sorted(glob.glob(os.path.join(MAPS, 'tiles_karten_teil*.zip'))):
+    for p in sorted(glob.glob(os.path.join(MAPS, praefix + '_teil*.zip'))):
         print(os.path.basename(p), '%.1f MB' % (os.path.getsize(p) / 1e6))
     print('%d Karten' % len(fertig))
 
