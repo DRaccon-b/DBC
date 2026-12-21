@@ -1,0 +1,11157 @@
+{
+ "kachel": 16,
+ "breite_kacheln": 40,
+ "hoehe_kacheln": 17,
+ "animationsbereich_hoehe_kacheln": 9,
+ "animationsbilder": 4,
+ "bilddauer_ms": 170,
+ "objekte": [
+  {
+   "name": "k56/innen-00",
+   "datei": "varianten/innen-00.png",
+   "animation": "wehen",
+   "slot_kacheln": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      85,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      5
+     ]
+    },
+    {
+     "block": [
+      87,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      5
+     ]
+    },
+    {
+     "block": [
+      103,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-01",
+   "datei": "varianten/innen-01.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 3,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      77,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      78,
+      2
+     ]
+    },
+    {
+     "block": [
+      81,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      82,
+      2
+     ]
+    },
+    {
+     "block": [
+      87,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      2
+     ]
+    },
+    {
+     "block": [
+      95,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      2
+     ]
+    },
+    {
+     "block": [
+      109,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      2
+     ]
+    },
+    {
+     "block": [
+      80,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      81,
+      3
+     ]
+    },
+    {
+     "block": [
+      86,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      87,
+      3
+     ]
+    },
+    {
+     "block": [
+      96,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      97,
+      3
+     ]
+    },
+    {
+     "block": [
+      104,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      105,
+      3
+     ]
+    },
+    {
+     "block": [
+      106,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      3
+     ]
+    },
+    {
+     "block": [
+      75,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      4
+     ]
+    },
+    {
+     "block": [
+      89,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      90,
+      4
+     ]
+    },
+    {
+     "block": [
+      84,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      85,
+      5
+     ]
+    },
+    {
+     "block": [
+      86,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      87,
+      5
+     ]
+    },
+    {
+     "block": [
+      88,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      89,
+      5
+     ]
+    },
+    {
+     "block": [
+      94,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      95,
+      5
+     ]
+    },
+    {
+     "block": [
+      98,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      99,
+      5
+     ]
+    },
+    {
+     "block": [
+      102,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      103,
+      5
+     ]
+    },
+    {
+     "block": [
+      104,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      105,
+      5
+     ]
+    },
+    {
+     "block": [
+      74,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      7
+     ]
+    },
+    {
+     "block": [
+      74,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      9
+     ]
+    },
+    {
+     "block": [
+      106,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      9
+     ]
+    },
+    {
+     "block": [
+      73,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      10
+     ]
+    },
+    {
+     "block": [
+      109,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      10
+     ]
+    },
+    {
+     "block": [
+      74,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      11
+     ]
+    },
+    {
+     "block": [
+      107,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      12
+     ]
+    },
+    {
+     "block": [
+      109,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      14
+     ]
+    },
+    {
+     "block": [
+      106,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      15
+     ]
+    },
+    {
+     "block": [
+      75,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      16
+     ]
+    },
+    {
+     "block": [
+      74,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      17
+     ]
+    },
+    {
+     "block": [
+      108,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      19
+     ]
+    },
+    {
+     "block": [
+      75,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      22
+     ]
+    },
+    {
+     "block": [
+      106,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      23
+     ]
+    },
+    {
+     "block": [
+      106,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      25
+     ]
+    },
+    {
+     "block": [
+      108,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      25
+     ]
+    },
+    {
+     "block": [
+      73,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      26
+     ]
+    },
+    {
+     "block": [
+      109,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      26
+     ]
+    },
+    {
+     "block": [
+      73,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      30
+     ]
+    },
+    {
+     "block": [
+      75,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      30
+     ]
+    },
+    {
+     "block": [
+      107,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      30
+     ]
+    },
+    {
+     "block": [
+      106,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      31
+     ]
+    },
+    {
+     "block": [
+      108,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      31
+     ]
+    },
+    {
+     "block": [
+      79,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      80,
+      32
+     ]
+    },
+    {
+     "block": [
+      83,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      84,
+      32
+     ]
+    },
+    {
+     "block": [
+      101,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      102,
+      32
+     ]
+    },
+    {
+     "block": [
+      105,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      106,
+      32
+     ]
+    },
+    {
+     "block": [
+      107,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      32
+     ]
+    },
+    {
+     "block": [
+      109,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      32
+     ]
+    },
+    {
+     "block": [
+      84,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      85,
+      33
+     ]
+    },
+    {
+     "block": [
+      96,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      97,
+      33
+     ]
+    },
+    {
+     "block": [
+      83,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      84,
+      34
+     ]
+    },
+    {
+     "block": [
+      89,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      90,
+      34
+     ]
+    },
+    {
+     "block": [
+      97,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      34
+     ]
+    },
+    {
+     "block": [
+      109,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      34
+     ]
+    },
+    {
+     "block": [
+      80,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      81,
+      35
+     ]
+    },
+    {
+     "block": [
+      84,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      85,
+      35
+     ]
+    },
+    {
+     "block": [
+      92,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      93,
+      35
+     ]
+    },
+    {
+     "block": [
+      81,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      82,
+      36
+     ]
+    },
+    {
+     "block": [
+      83,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      84,
+      36
+     ]
+    },
+    {
+     "block": [
+      89,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      90,
+      36
+     ]
+    },
+    {
+     "block": [
+      93,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      36
+     ]
+    },
+    {
+     "block": [
+      74,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      37
+     ]
+    },
+    {
+     "block": [
+      78,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      79,
+      37
+     ]
+    },
+    {
+     "block": [
+      92,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      93,
+      37
+     ]
+    },
+    {
+     "block": [
+      104,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      105,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-01_m",
+   "datei": "varianten/innen-01_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 6,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      73,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      2
+     ]
+    },
+    {
+     "block": [
+      75,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      2
+     ]
+    },
+    {
+     "block": [
+      91,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      2
+     ]
+    },
+    {
+     "block": [
+      97,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      2
+     ]
+    },
+    {
+     "block": [
+      99,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      100,
+      2
+     ]
+    },
+    {
+     "block": [
+      107,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      2
+     ]
+    },
+    {
+     "block": [
+      76,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      77,
+      3
+     ]
+    },
+    {
+     "block": [
+      84,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      85,
+      3
+     ]
+    },
+    {
+     "block": [
+      94,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      95,
+      3
+     ]
+    },
+    {
+     "block": [
+      98,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      99,
+      3
+     ]
+    },
+    {
+     "block": [
+      102,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      103,
+      3
+     ]
+    },
+    {
+     "block": [
+      108,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      3
+     ]
+    },
+    {
+     "block": [
+      77,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      78,
+      4
+     ]
+    },
+    {
+     "block": [
+      79,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      80,
+      4
+     ]
+    },
+    {
+     "block": [
+      85,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      4
+     ]
+    },
+    {
+     "block": [
+      87,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      4
+     ]
+    },
+    {
+     "block": [
+      95,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      4
+     ]
+    },
+    {
+     "block": [
+      99,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      100,
+      4
+     ]
+    },
+    {
+     "block": [
+      103,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      4
+     ]
+    },
+    {
+     "block": [
+      76,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      77,
+      5
+     ]
+    },
+    {
+     "block": [
+      96,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      97,
+      5
+     ]
+    },
+    {
+     "block": [
+      106,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      5
+     ]
+    },
+    {
+     "block": [
+      108,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      5
+     ]
+    },
+    {
+     "block": [
+      73,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      8
+     ]
+    },
+    {
+     "block": [
+      75,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      8
+     ]
+    },
+    {
+     "block": [
+      107,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      8
+     ]
+    },
+    {
+     "block": [
+      108,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      9
+     ]
+    },
+    {
+     "block": [
+      107,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      10
+     ]
+    },
+    {
+     "block": [
+      106,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      13
+     ]
+    },
+    {
+     "block": [
+      73,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      16
+     ]
+    },
+    {
+     "block": [
+      106,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      17
+     ]
+    },
+    {
+     "block": [
+      108,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      17
+     ]
+    },
+    {
+     "block": [
+      73,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      18
+     ]
+    },
+    {
+     "block": [
+      74,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      19
+     ]
+    },
+    {
+     "block": [
+      106,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      19
+     ]
+    },
+    {
+     "block": [
+      73,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      20
+     ]
+    },
+    {
+     "block": [
+      109,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      20
+     ]
+    },
+    {
+     "block": [
+      106,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      27
+     ]
+    },
+    {
+     "block": [
+      75,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      28
+     ]
+    },
+    {
+     "block": [
+      107,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      28
+     ]
+    },
+    {
+     "block": [
+      74,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      29
+     ]
+    },
+    {
+     "block": [
+      106,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      29
+     ]
+    },
+    {
+     "block": [
+      77,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      78,
+      32
+     ]
+    },
+    {
+     "block": [
+      85,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      32
+     ]
+    },
+    {
+     "block": [
+      74,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      33
+     ]
+    },
+    {
+     "block": [
+      88,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      89,
+      33
+     ]
+    },
+    {
+     "block": [
+      92,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      93,
+      33
+     ]
+    },
+    {
+     "block": [
+      102,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      103,
+      33
+     ]
+    },
+    {
+     "block": [
+      75,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      34
+     ]
+    },
+    {
+     "block": [
+      77,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      78,
+      34
+     ]
+    },
+    {
+     "block": [
+      85,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      34
+     ]
+    },
+    {
+     "block": [
+      93,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      34
+     ]
+    },
+    {
+     "block": [
+      95,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      34
+     ]
+    },
+    {
+     "block": [
+      107,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      34
+     ]
+    },
+    {
+     "block": [
+      74,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      35
+     ]
+    },
+    {
+     "block": [
+      78,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      79,
+      35
+     ]
+    },
+    {
+     "block": [
+      88,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      89,
+      35
+     ]
+    },
+    {
+     "block": [
+      94,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      95,
+      35
+     ]
+    },
+    {
+     "block": [
+      104,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      105,
+      35
+     ]
+    },
+    {
+     "block": [
+      87,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      36
+     ]
+    },
+    {
+     "block": [
+      91,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      36
+     ]
+    },
+    {
+     "block": [
+      97,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      36
+     ]
+    },
+    {
+     "block": [
+      99,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      100,
+      36
+     ]
+    },
+    {
+     "block": [
+      103,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      36
+     ]
+    },
+    {
+     "block": [
+      105,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      106,
+      36
+     ]
+    },
+    {
+     "block": [
+      109,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      36
+     ]
+    },
+    {
+     "block": [
+      90,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-02",
+   "datei": "varianten/innen-02.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 9,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      83,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      84,
+      2
+     ]
+    },
+    {
+     "block": [
+      85,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      2
+     ]
+    },
+    {
+     "block": [
+      89,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      90,
+      2
+     ]
+    },
+    {
+     "block": [
+      93,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      2
+     ]
+    },
+    {
+     "block": [
+      82,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      83,
+      3
+     ]
+    },
+    {
+     "block": [
+      100,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      101,
+      3
+     ]
+    },
+    {
+     "block": [
+      73,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      4
+     ]
+    },
+    {
+     "block": [
+      93,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      4
+     ]
+    },
+    {
+     "block": [
+      97,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      4
+     ]
+    },
+    {
+     "block": [
+      101,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      102,
+      4
+     ]
+    },
+    {
+     "block": [
+      107,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      4
+     ]
+    },
+    {
+     "block": [
+      90,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      5
+     ]
+    },
+    {
+     "block": [
+      100,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      101,
+      5
+     ]
+    },
+    {
+     "block": [
+      108,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      7
+     ]
+    },
+    {
+     "block": [
+      109,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      8
+     ]
+    },
+    {
+     "block": [
+      75,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      10
+     ]
+    },
+    {
+     "block": [
+      75,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      12
+     ]
+    },
+    {
+     "block": [
+      75,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      14
+     ]
+    },
+    {
+     "block": [
+      107,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      14
+     ]
+    },
+    {
+     "block": [
+      74,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      15
+     ]
+    },
+    {
+     "block": [
+      108,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      15
+     ]
+    },
+    {
+     "block": [
+      109,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      16
+     ]
+    },
+    {
+     "block": [
+      108,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      23
+     ]
+    },
+    {
+     "block": [
+      75,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      24
+     ]
+    },
+    {
+     "block": [
+      109,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      24
+     ]
+    },
+    {
+     "block": [
+      109,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      30
+     ]
+    },
+    {
+     "block": [
+      75,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      32
+     ]
+    },
+    {
+     "block": [
+      93,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      32
+     ]
+    },
+    {
+     "block": [
+      76,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      77,
+      33
+     ]
+    },
+    {
+     "block": [
+      90,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      33
+     ]
+    },
+    {
+     "block": [
+      106,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      33
+     ]
+    },
+    {
+     "block": [
+      108,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      33
+     ]
+    },
+    {
+     "block": [
+      73,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      34
+     ]
+    },
+    {
+     "block": [
+      82,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      83,
+      35
+     ]
+    },
+    {
+     "block": [
+      86,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      87,
+      35
+     ]
+    },
+    {
+     "block": [
+      98,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      99,
+      35
+     ]
+    },
+    {
+     "block": [
+      108,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      35
+     ]
+    },
+    {
+     "block": [
+      73,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      36
+     ]
+    },
+    {
+     "block": [
+      82,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      83,
+      37
+     ]
+    },
+    {
+     "block": [
+      106,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      37
+     ]
+    },
+    {
+     "block": [
+      108,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-02_m",
+   "datei": "varianten/innen-02_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 12,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      79,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      80,
+      2
+     ]
+    },
+    {
+     "block": [
+      103,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      2
+     ]
+    },
+    {
+     "block": [
+      105,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      106,
+      4
+     ]
+    },
+    {
+     "block": [
+      109,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      4
+     ]
+    },
+    {
+     "block": [
+      74,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      5
+     ]
+    },
+    {
+     "block": [
+      78,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      79,
+      5
+     ]
+    },
+    {
+     "block": [
+      92,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      93,
+      5
+     ]
+    },
+    {
+     "block": [
+      73,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      14
+     ]
+    },
+    {
+     "block": [
+      107,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      20
+     ]
+    },
+    {
+     "block": [
+      106,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      21
+     ]
+    },
+    {
+     "block": [
+      73,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      22
+     ]
+    },
+    {
+     "block": [
+      109,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      22
+     ]
+    },
+    {
+     "block": [
+      73,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      24
+     ]
+    },
+    {
+     "block": [
+      75,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      26
+     ]
+    },
+    {
+     "block": [
+      74,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      27
+     ]
+    },
+    {
+     "block": [
+      109,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      28
+     ]
+    },
+    {
+     "block": [
+      108,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      29
+     ]
+    },
+    {
+     "block": [
+      74,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      31
+     ]
+    },
+    {
+     "block": [
+      87,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      32
+     ]
+    },
+    {
+     "block": [
+      89,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      90,
+      32
+     ]
+    },
+    {
+     "block": [
+      95,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      32
+     ]
+    },
+    {
+     "block": [
+      97,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      32
+     ]
+    },
+    {
+     "block": [
+      103,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      32
+     ]
+    },
+    {
+     "block": [
+      86,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      87,
+      33
+     ]
+    },
+    {
+     "block": [
+      98,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      99,
+      33
+     ]
+    },
+    {
+     "block": [
+      87,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      34
+     ]
+    },
+    {
+     "block": [
+      101,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      102,
+      34
+     ]
+    },
+    {
+     "block": [
+      103,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      104,
+      34
+     ]
+    },
+    {
+     "block": [
+      105,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      106,
+      34
+     ]
+    },
+    {
+     "block": [
+      90,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      35
+     ]
+    },
+    {
+     "block": [
+      96,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      97,
+      35
+     ]
+    },
+    {
+     "block": [
+      106,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      35
+     ]
+    },
+    {
+     "block": [
+      79,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      80,
+      36
+     ]
+    },
+    {
+     "block": [
+      84,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      85,
+      37
+     ]
+    },
+    {
+     "block": [
+      94,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      95,
+      37
+     ]
+    },
+    {
+     "block": [
+      102,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      103,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-06",
+   "datei": "varianten/innen-06.png",
+   "animation": "wehen",
+   "slot_kacheln": {
+    "x": 15,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      95,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      5
+     ]
+    },
+    {
+     "block": [
+      109,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-08",
+   "datei": "varianten/innen-08.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 18,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      74,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      3
+     ]
+    },
+    {
+     "block": [
+      88,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      89,
+      3
+     ]
+    },
+    {
+     "block": [
+      92,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      93,
+      3
+     ]
+    },
+    {
+     "block": [
+      81,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      82,
+      4
+     ]
+    },
+    {
+     "block": [
+      91,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      4
+     ]
+    },
+    {
+     "block": [
+      80,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      81,
+      5
+     ]
+    },
+    {
+     "block": [
+      73,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      6
+     ]
+    },
+    {
+     "block": [
+      109,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      6
+     ]
+    },
+    {
+     "block": [
+      106,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      7
+     ]
+    },
+    {
+     "block": [
+      106,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      107,
+      11
+     ]
+    },
+    {
+     "block": [
+      73,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      12
+     ]
+    },
+    {
+     "block": [
+      108,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      13
+     ]
+    },
+    {
+     "block": [
+      107,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      16
+     ]
+    },
+    {
+     "block": [
+      75,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      18
+     ]
+    },
+    {
+     "block": [
+      75,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      20
+     ]
+    },
+    {
+     "block": [
+      108,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      27
+     ]
+    },
+    {
+     "block": [
+      73,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      28
+     ]
+    },
+    {
+     "block": [
+      91,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      32
+     ]
+    },
+    {
+     "block": [
+      78,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      79,
+      33
+     ]
+    },
+    {
+     "block": [
+      82,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      83,
+      33
+     ]
+    },
+    {
+     "block": [
+      94,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      95,
+      33
+     ]
+    },
+    {
+     "block": [
+      100,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      101,
+      33
+     ]
+    },
+    {
+     "block": [
+      91,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      34
+     ]
+    },
+    {
+     "block": [
+      76,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      77,
+      35
+     ]
+    },
+    {
+     "block": [
+      101,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      102,
+      36
+     ]
+    },
+    {
+     "block": [
+      76,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      77,
+      37
+     ]
+    },
+    {
+     "block": [
+      86,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      87,
+      37
+     ]
+    },
+    {
+     "block": [
+      98,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      99,
+      37
+     ]
+    },
+    {
+     "block": [
+      100,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      101,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-08_m",
+   "datei": "varianten/innen-08_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 21,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      101,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      102,
+      2
+     ]
+    },
+    {
+     "block": [
+      105,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      106,
+      2
+     ]
+    },
+    {
+     "block": [
+      78,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      79,
+      3
+     ]
+    },
+    {
+     "block": [
+      90,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      3
+     ]
+    },
+    {
+     "block": [
+      83,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      84,
+      4
+     ]
+    },
+    {
+     "block": [
+      82,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      83,
+      5
+     ]
+    },
+    {
+     "block": [
+      75,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      6
+     ]
+    },
+    {
+     "block": [
+      107,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      6
+     ]
+    },
+    {
+     "block": [
+      108,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      11
+     ]
+    },
+    {
+     "block": [
+      109,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      12
+     ]
+    },
+    {
+     "block": [
+      74,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      13
+     ]
+    },
+    {
+     "block": [
+      107,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      18
+     ]
+    },
+    {
+     "block": [
+      109,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      110,
+      18
+     ]
+    },
+    {
+     "block": [
+      74,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      21
+     ]
+    },
+    {
+     "block": [
+      108,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      109,
+      21
+     ]
+    },
+    {
+     "block": [
+      107,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      22
+     ]
+    },
+    {
+     "block": [
+      74,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      23
+     ]
+    },
+    {
+     "block": [
+      107,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      24
+     ]
+    },
+    {
+     "block": [
+      74,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      75,
+      25
+     ]
+    },
+    {
+     "block": [
+      107,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      26
+     ]
+    },
+    {
+     "block": [
+      73,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      74,
+      32
+     ]
+    },
+    {
+     "block": [
+      81,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      82,
+      32
+     ]
+    },
+    {
+     "block": [
+      99,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      100,
+      32
+     ]
+    },
+    {
+     "block": [
+      80,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      81,
+      33
+     ]
+    },
+    {
+     "block": [
+      104,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      105,
+      33
+     ]
+    },
+    {
+     "block": [
+      79,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      80,
+      34
+     ]
+    },
+    {
+     "block": [
+      81,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      82,
+      34
+     ]
+    },
+    {
+     "block": [
+      99,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      100,
+      34
+     ]
+    },
+    {
+     "block": [
+      100,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      101,
+      35
+     ]
+    },
+    {
+     "block": [
+      102,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      103,
+      35
+     ]
+    },
+    {
+     "block": [
+      75,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      76,
+      36
+     ]
+    },
+    {
+     "block": [
+      77,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      78,
+      36
+     ]
+    },
+    {
+     "block": [
+      85,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      86,
+      36
+     ]
+    },
+    {
+     "block": [
+      95,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      36
+     ]
+    },
+    {
+     "block": [
+      107,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      108,
+      36
+     ]
+    },
+    {
+     "block": [
+      80,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      81,
+      37
+     ]
+    },
+    {
+     "block": [
+      88,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      89,
+      37
+     ]
+    },
+    {
+     "block": [
+      96,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      97,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-09",
+   "datei": "varianten/innen-09.png",
+   "animation": "wehen",
+   "slot_kacheln": {
+    "x": 24,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      97,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      98,
+      5
+     ]
+    },
+    {
+     "block": [
+      91,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      92,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum00",
+   "datei": "varianten/k01-baum00.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 27,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      9,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      4
+     ]
+    },
+    {
+     "block": [
+      19,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      20,
+      4
+     ]
+    },
+    {
+     "block": [
+      27,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      28,
+      4
+     ]
+    },
+    {
+     "block": [
+      10,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      11,
+      5
+     ]
+    },
+    {
+     "block": [
+      0,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      7
+     ]
+    },
+    {
+     "block": [
+      36,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      7
+     ]
+    },
+    {
+     "block": [
+      1,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      8
+     ]
+    },
+    {
+     "block": [
+      1,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      10
+     ]
+    },
+    {
+     "block": [
+      0,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      11
+     ]
+    },
+    {
+     "block": [
+      34,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      13
+     ]
+    },
+    {
+     "block": [
+      34,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      15
+     ]
+    },
+    {
+     "block": [
+      36,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      17
+     ]
+    },
+    {
+     "block": [
+      0,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      23
+     ]
+    },
+    {
+     "block": [
+      36,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      23
+     ]
+    },
+    {
+     "block": [
+      0,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      25
+     ]
+    },
+    {
+     "block": [
+      34,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      27
+     ]
+    },
+    {
+     "block": [
+      3,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      28
+     ]
+    },
+    {
+     "block": [
+      0,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      29
+     ]
+    },
+    {
+     "block": [
+      20,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      21,
+      33
+     ]
+    },
+    {
+     "block": [
+      24,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      25,
+      33
+     ]
+    },
+    {
+     "block": [
+      7,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      8,
+      34
+     ]
+    },
+    {
+     "block": [
+      15,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      34
+     ]
+    },
+    {
+     "block": [
+      26,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      27,
+      35
+     ]
+    },
+    {
+     "block": [
+      6,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum00_m",
+   "datei": "varianten/k01-baum00_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 30,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      3,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      2
+     ]
+    },
+    {
+     "block": [
+      5,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      6,
+      2
+     ]
+    },
+    {
+     "block": [
+      9,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      2
+     ]
+    },
+    {
+     "block": [
+      21,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      22,
+      2
+     ]
+    },
+    {
+     "block": [
+      29,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      2
+     ]
+    },
+    {
+     "block": [
+      4,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      5,
+      3
+     ]
+    },
+    {
+     "block": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      3
+     ]
+    },
+    {
+     "block": [
+      8,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      9,
+      3
+     ]
+    },
+    {
+     "block": [
+      10,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      11,
+      3
+     ]
+    },
+    {
+     "block": [
+      36,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      3
+     ]
+    },
+    {
+     "block": [
+      34,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      11
+     ]
+    },
+    {
+     "block": [
+      35,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      12
+     ]
+    },
+    {
+     "block": [
+      1,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      14
+     ]
+    },
+    {
+     "block": [
+      3,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      14
+     ]
+    },
+    {
+     "block": [
+      34,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      19
+     ]
+    },
+    {
+     "block": [
+      36,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      21
+     ]
+    },
+    {
+     "block": [
+      2,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      27
+     ]
+    },
+    {
+     "block": [
+      5,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      6,
+      32
+     ]
+    },
+    {
+     "block": [
+      8,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      9,
+      33
+     ]
+    },
+    {
+     "block": [
+      16,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      17,
+      33
+     ]
+    },
+    {
+     "block": [
+      22,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      23,
+      33
+     ]
+    },
+    {
+     "block": [
+      32,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      33,
+      33
+     ]
+    },
+    {
+     "block": [
+      30,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      31,
+      35
+     ]
+    },
+    {
+     "block": [
+      34,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      35
+     ]
+    },
+    {
+     "block": [
+      11,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      12,
+      36
+     ]
+    },
+    {
+     "block": [
+      27,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      28,
+      36
+     ]
+    },
+    {
+     "block": [
+      22,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      23,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum01",
+   "datei": "varianten/k01-baum01.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 33,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      19,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      20,
+      2
+     ]
+    },
+    {
+     "block": [
+      12,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      3
+     ]
+    },
+    {
+     "block": [
+      14,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      15,
+      3
+     ]
+    },
+    {
+     "block": [
+      28,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      29,
+      3
+     ]
+    },
+    {
+     "block": [
+      33,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      34,
+      4
+     ]
+    },
+    {
+     "block": [
+      20,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      21,
+      5
+     ]
+    },
+    {
+     "block": [
+      35,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      6
+     ]
+    },
+    {
+     "block": [
+      0,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      9
+     ]
+    },
+    {
+     "block": [
+      2,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      9
+     ]
+    },
+    {
+     "block": [
+      35,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      14
+     ]
+    },
+    {
+     "block": [
+      1,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      18
+     ]
+    },
+    {
+     "block": [
+      1,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      22
+     ]
+    },
+    {
+     "block": [
+      35,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      22
+     ]
+    },
+    {
+     "block": [
+      34,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      25
+     ]
+    },
+    {
+     "block": [
+      0,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      27
+     ]
+    },
+    {
+     "block": [
+      3,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      30
+     ]
+    },
+    {
+     "block": [
+      26,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      27,
+      33
+     ]
+    },
+    {
+     "block": [
+      30,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      31,
+      33
+     ]
+    },
+    {
+     "block": [
+      34,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      33
+     ]
+    },
+    {
+     "block": [
+      5,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      6,
+      34
+     ]
+    },
+    {
+     "block": [
+      17,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      18,
+      34
+     ]
+    },
+    {
+     "block": [
+      16,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      17,
+      35
+     ]
+    },
+    {
+     "block": [
+      17,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      18,
+      36
+     ]
+    },
+    {
+     "block": [
+      8,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      9,
+      37
+     ]
+    },
+    {
+     "block": [
+      14,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      15,
+      37
+     ]
+    },
+    {
+     "block": [
+      30,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      31,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum01_m",
+   "datei": "varianten/k01-baum01_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 36,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      15,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      2
+     ]
+    },
+    {
+     "block": [
+      31,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      32,
+      2
+     ]
+    },
+    {
+     "block": [
+      26,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      27,
+      3
+     ]
+    },
+    {
+     "block": [
+      22,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      23,
+      5
+     ]
+    },
+    {
+     "block": [
+      26,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      27,
+      5
+     ]
+    },
+    {
+     "block": [
+      1,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      16
+     ]
+    },
+    {
+     "block": [
+      0,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      19
+     ]
+    },
+    {
+     "block": [
+      2,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      19
+     ]
+    },
+    {
+     "block": [
+      35,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      20
+     ]
+    },
+    {
+     "block": [
+      36,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      29
+     ]
+    },
+    {
+     "block": [
+      36,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      31
+     ]
+    },
+    {
+     "block": [
+      9,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      32
+     ]
+    },
+    {
+     "block": [
+      17,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      18,
+      32
+     ]
+    },
+    {
+     "block": [
+      14,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      15,
+      33
+     ]
+    },
+    {
+     "block": [
+      3,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      34
+     ]
+    },
+    {
+     "block": [
+      25,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      26,
+      34
+     ]
+    },
+    {
+     "block": [
+      8,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      9,
+      35
+     ]
+    },
+    {
+     "block": [
+      14,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      15,
+      35
+     ]
+    },
+    {
+     "block": [
+      15,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      36
+     ]
+    },
+    {
+     "block": [
+      25,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      26,
+      36
+     ]
+    },
+    {
+     "block": [
+      0,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      37
+     ]
+    },
+    {
+     "block": [
+      16,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      17,
+      37
+     ]
+    },
+    {
+     "block": [
+      18,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      19,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum04",
+   "datei": "varianten/k01-baum04.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 0,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      30,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      31,
+      3
+     ]
+    },
+    {
+     "block": [
+      23,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      24,
+      4
+     ]
+    },
+    {
+     "block": [
+      25,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      26,
+      4
+     ]
+    },
+    {
+     "block": [
+      16,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      17,
+      5
+     ]
+    },
+    {
+     "block": [
+      36,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      9
+     ]
+    },
+    {
+     "block": [
+      2,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      11
+     ]
+    },
+    {
+     "block": [
+      1,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      20
+     ]
+    },
+    {
+     "block": [
+      34,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      21
+     ]
+    },
+    {
+     "block": [
+      1,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      28
+     ]
+    },
+    {
+     "block": [
+      2,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      29
+     ]
+    },
+    {
+     "block": [
+      34,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      29
+     ]
+    },
+    {
+     "block": [
+      3,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      32
+     ]
+    },
+    {
+     "block": [
+      11,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      12,
+      32
+     ]
+    },
+    {
+     "block": [
+      13,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      14,
+      32
+     ]
+    },
+    {
+     "block": [
+      15,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      32
+     ]
+    },
+    {
+     "block": [
+      23,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      24,
+      32
+     ]
+    },
+    {
+     "block": [
+      18,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      19,
+      33
+     ]
+    },
+    {
+     "block": [
+      36,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      33
+     ]
+    },
+    {
+     "block": [
+      33,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      34,
+      34
+     ]
+    },
+    {
+     "block": [
+      35,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      34
+     ]
+    },
+    {
+     "block": [
+      18,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      19,
+      35
+     ]
+    },
+    {
+     "block": [
+      7,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      8,
+      36
+     ]
+    },
+    {
+     "block": [
+      4,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      5,
+      37
+     ]
+    },
+    {
+     "block": [
+      20,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      21,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum04_m",
+   "datei": "varianten/k01-baum04_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 3,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      25,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      26,
+      2
+     ]
+    },
+    {
+     "block": [
+      11,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      12,
+      4
+     ]
+    },
+    {
+     "block": [
+      13,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      14,
+      4
+     ]
+    },
+    {
+     "block": [
+      17,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      18,
+      4
+     ]
+    },
+    {
+     "block": [
+      14,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      15,
+      5
+     ]
+    },
+    {
+     "block": [
+      28,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      29,
+      5
+     ]
+    },
+    {
+     "block": [
+      32,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      33,
+      5
+     ]
+    },
+    {
+     "block": [
+      3,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      10
+     ]
+    },
+    {
+     "block": [
+      3,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      18
+     ]
+    },
+    {
+     "block": [
+      36,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      25
+     ]
+    },
+    {
+     "block": [
+      35,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      30
+     ]
+    },
+    {
+     "block": [
+      7,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      8,
+      32
+     ]
+    },
+    {
+     "block": [
+      23,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      24,
+      34
+     ]
+    },
+    {
+     "block": [
+      32,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      33,
+      35
+     ]
+    },
+    {
+     "block": [
+      1,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      36
+     ]
+    },
+    {
+     "block": [
+      5,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      6,
+      36
+     ]
+    },
+    {
+     "block": [
+      13,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      14,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum15",
+   "datei": "varianten/k01-baum15.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 6,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      23,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      24,
+      2
+     ]
+    },
+    {
+     "block": [
+      27,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      28,
+      2
+     ]
+    },
+    {
+     "block": [
+      21,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      22,
+      4
+     ]
+    },
+    {
+     "block": [
+      35,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      4
+     ]
+    },
+    {
+     "block": [
+      0,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      5
+     ]
+    },
+    {
+     "block": [
+      8,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      9,
+      5
+     ]
+    },
+    {
+     "block": [
+      30,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      31,
+      5
+     ]
+    },
+    {
+     "block": [
+      1,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      6
+     ]
+    },
+    {
+     "block": [
+      3,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      16
+     ]
+    },
+    {
+     "block": [
+      2,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      17
+     ]
+    },
+    {
+     "block": [
+      35,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      18
+     ]
+    },
+    {
+     "block": [
+      3,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      22
+     ]
+    },
+    {
+     "block": [
+      2,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      23
+     ]
+    },
+    {
+     "block": [
+      1,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      24
+     ]
+    },
+    {
+     "block": [
+      35,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      24
+     ]
+    },
+    {
+     "block": [
+      1,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      30
+     ]
+    },
+    {
+     "block": [
+      33,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      34,
+      32
+     ]
+    },
+    {
+     "block": [
+      6,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      33
+     ]
+    },
+    {
+     "block": [
+      9,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      34
+     ]
+    },
+    {
+     "block": [
+      27,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      28,
+      34
+     ]
+    },
+    {
+     "block": [
+      6,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      35
+     ]
+    },
+    {
+     "block": [
+      21,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      22,
+      36
+     ]
+    },
+    {
+     "block": [
+      23,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      24,
+      36
+     ]
+    },
+    {
+     "block": [
+      29,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      36
+     ]
+    },
+    {
+     "block": [
+      33,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      34,
+      36
+     ]
+    },
+    {
+     "block": [
+      35,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      36
+     ]
+    },
+    {
+     "block": [
+      28,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      29,
+      37
+     ]
+    },
+    {
+     "block": [
+      34,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/k01-baum15_m",
+   "datei": "varianten/k01-baum15_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 9,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      18,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      19,
+      3
+     ]
+    },
+    {
+     "block": [
+      32,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      33,
+      3
+     ]
+    },
+    {
+     "block": [
+      4,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      5,
+      5
+     ]
+    },
+    {
+     "block": [
+      34,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      5
+     ]
+    },
+    {
+     "block": [
+      3,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      12
+     ]
+    },
+    {
+     "block": [
+      0,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      13
+     ]
+    },
+    {
+     "block": [
+      2,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      13
+     ]
+    },
+    {
+     "block": [
+      2,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      25
+     ]
+    },
+    {
+     "block": [
+      35,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      26
+     ]
+    },
+    {
+     "block": [
+      2,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      33
+     ]
+    },
+    {
+     "block": [
+      10,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      11,
+      33
+     ]
+    },
+    {
+     "block": [
+      11,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      12,
+      34
+     ]
+    },
+    {
+     "block": [
+      0,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      35
+     ]
+    },
+    {
+     "block": [
+      4,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      5,
+      35
+     ]
+    },
+    {
+     "block": [
+      10,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      11,
+      35
+     ]
+    },
+    {
+     "block": [
+      31,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      32,
+      36
+     ]
+    },
+    {
+     "block": [
+      12,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-00",
+   "datei": "varianten/verzerrt-00.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 12,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      39,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      2
+     ]
+    },
+    {
+     "block": [
+      47,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      48,
+      2
+     ]
+    },
+    {
+     "block": [
+      49,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      50,
+      2
+     ]
+    },
+    {
+     "block": [
+      51,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      2
+     ]
+    },
+    {
+     "block": [
+      53,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      54,
+      2
+     ]
+    },
+    {
+     "block": [
+      61,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      62,
+      2
+     ]
+    },
+    {
+     "block": [
+      69,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      70,
+      2
+     ]
+    },
+    {
+     "block": [
+      71,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      2
+     ]
+    },
+    {
+     "block": [
+      42,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      3
+     ]
+    },
+    {
+     "block": [
+      44,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      45,
+      3
+     ]
+    },
+    {
+     "block": [
+      48,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      3
+     ]
+    },
+    {
+     "block": [
+      50,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      51,
+      3
+     ]
+    },
+    {
+     "block": [
+      66,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      67,
+      3
+     ]
+    },
+    {
+     "block": [
+      68,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      69,
+      3
+     ]
+    },
+    {
+     "block": [
+      43,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      44,
+      4
+     ]
+    },
+    {
+     "block": [
+      51,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      4
+     ]
+    },
+    {
+     "block": [
+      63,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      64,
+      4
+     ]
+    },
+    {
+     "block": [
+      65,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      4
+     ]
+    },
+    {
+     "block": [
+      40,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      41,
+      5
+     ]
+    },
+    {
+     "block": [
+      42,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      5
+     ]
+    },
+    {
+     "block": [
+      66,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      67,
+      5
+     ]
+    },
+    {
+     "block": [
+      71,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      6
+     ]
+    },
+    {
+     "block": [
+      38,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      7
+     ]
+    },
+    {
+     "block": [
+      71,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      8
+     ]
+    },
+    {
+     "block": [
+      70,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      9
+     ]
+    },
+    {
+     "block": [
+      72,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      9
+     ]
+    },
+    {
+     "block": [
+      39,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      10
+     ]
+    },
+    {
+     "block": [
+      37,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      12
+     ]
+    },
+    {
+     "block": [
+      72,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      13
+     ]
+    },
+    {
+     "block": [
+      37,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      14
+     ]
+    },
+    {
+     "block": [
+      38,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      15
+     ]
+    },
+    {
+     "block": [
+      70,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      15
+     ]
+    },
+    {
+     "block": [
+      39,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      16
+     ]
+    },
+    {
+     "block": [
+      71,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      16
+     ]
+    },
+    {
+     "block": [
+      71,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      18
+     ]
+    },
+    {
+     "block": [
+      37,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      20
+     ]
+    },
+    {
+     "block": [
+      38,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      21
+     ]
+    },
+    {
+     "block": [
+      72,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      21
+     ]
+    },
+    {
+     "block": [
+      39,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      22
+     ]
+    },
+    {
+     "block": [
+      72,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      23
+     ]
+    },
+    {
+     "block": [
+      71,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      24
+     ]
+    },
+    {
+     "block": [
+      38,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      25
+     ]
+    },
+    {
+     "block": [
+      72,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      25
+     ]
+    },
+    {
+     "block": [
+      37,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      26
+     ]
+    },
+    {
+     "block": [
+      72,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      27
+     ]
+    },
+    {
+     "block": [
+      72,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      29
+     ]
+    },
+    {
+     "block": [
+      39,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      30
+     ]
+    },
+    {
+     "block": [
+      39,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      32
+     ]
+    },
+    {
+     "block": [
+      49,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      50,
+      32
+     ]
+    },
+    {
+     "block": [
+      40,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      41,
+      33
+     ]
+    },
+    {
+     "block": [
+      50,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      51,
+      33
+     ]
+    },
+    {
+     "block": [
+      60,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      61,
+      33
+     ]
+    },
+    {
+     "block": [
+      66,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      67,
+      33
+     ]
+    },
+    {
+     "block": [
+      68,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      69,
+      33
+     ]
+    },
+    {
+     "block": [
+      70,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      33
+     ]
+    },
+    {
+     "block": [
+      57,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      34
+     ]
+    },
+    {
+     "block": [
+      38,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      35
+     ]
+    },
+    {
+     "block": [
+      42,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      35
+     ]
+    },
+    {
+     "block": [
+      44,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      45,
+      35
+     ]
+    },
+    {
+     "block": [
+      62,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      63,
+      35
+     ]
+    },
+    {
+     "block": [
+      70,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      35
+     ]
+    },
+    {
+     "block": [
+      39,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      36
+     ]
+    },
+    {
+     "block": [
+      45,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      36
+     ]
+    },
+    {
+     "block": [
+      49,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      50,
+      36
+     ]
+    },
+    {
+     "block": [
+      59,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      60,
+      36
+     ]
+    },
+    {
+     "block": [
+      61,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      62,
+      36
+     ]
+    },
+    {
+     "block": [
+      63,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      64,
+      36
+     ]
+    },
+    {
+     "block": [
+      44,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      45,
+      37
+     ]
+    },
+    {
+     "block": [
+      52,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      53,
+      37
+     ]
+    },
+    {
+     "block": [
+      54,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      55,
+      37
+     ]
+    },
+    {
+     "block": [
+      58,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      59,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-00_m",
+   "datei": "varianten/verzerrt-00_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 15,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      41,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      42,
+      2
+     ]
+    },
+    {
+     "block": [
+      43,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      44,
+      2
+     ]
+    },
+    {
+     "block": [
+      57,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      2
+     ]
+    },
+    {
+     "block": [
+      67,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      68,
+      2
+     ]
+    },
+    {
+     "block": [
+      46,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      47,
+      3
+     ]
+    },
+    {
+     "block": [
+      54,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      55,
+      3
+     ]
+    },
+    {
+     "block": [
+      60,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      61,
+      3
+     ]
+    },
+    {
+     "block": [
+      70,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      3
+     ]
+    },
+    {
+     "block": [
+      37,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      4
+     ]
+    },
+    {
+     "block": [
+      39,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      4
+     ]
+    },
+    {
+     "block": [
+      41,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      42,
+      4
+     ]
+    },
+    {
+     "block": [
+      45,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      4
+     ]
+    },
+    {
+     "block": [
+      49,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      50,
+      4
+     ]
+    },
+    {
+     "block": [
+      55,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      56,
+      4
+     ]
+    },
+    {
+     "block": [
+      71,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      4
+     ]
+    },
+    {
+     "block": [
+      50,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      51,
+      5
+     ]
+    },
+    {
+     "block": [
+      52,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      53,
+      5
+     ]
+    },
+    {
+     "block": [
+      56,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      57,
+      5
+     ]
+    },
+    {
+     "block": [
+      58,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      59,
+      5
+     ]
+    },
+    {
+     "block": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      65,
+      5
+     ]
+    },
+    {
+     "block": [
+      72,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      5
+     ]
+    },
+    {
+     "block": [
+      37,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      6
+     ]
+    },
+    {
+     "block": [
+      39,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      6
+     ]
+    },
+    {
+     "block": [
+      70,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      7
+     ]
+    },
+    {
+     "block": [
+      37,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      8
+     ]
+    },
+    {
+     "block": [
+      39,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      8
+     ]
+    },
+    {
+     "block": [
+      38,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      9
+     ]
+    },
+    {
+     "block": [
+      39,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      12
+     ]
+    },
+    {
+     "block": [
+      38,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      13
+     ]
+    },
+    {
+     "block": [
+      70,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      13
+     ]
+    },
+    {
+     "block": [
+      71,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      14
+     ]
+    },
+    {
+     "block": [
+      72,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      15
+     ]
+    },
+    {
+     "block": [
+      70,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      17
+     ]
+    },
+    {
+     "block": [
+      72,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      17
+     ]
+    },
+    {
+     "block": [
+      39,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      18
+     ]
+    },
+    {
+     "block": [
+      70,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      19
+     ]
+    },
+    {
+     "block": [
+      71,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      20
+     ]
+    },
+    {
+     "block": [
+      37,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      22
+     ]
+    },
+    {
+     "block": [
+      39,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      24
+     ]
+    },
+    {
+     "block": [
+      38,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      27
+     ]
+    },
+    {
+     "block": [
+      37,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      28
+     ]
+    },
+    {
+     "block": [
+      38,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      29
+     ]
+    },
+    {
+     "block": [
+      70,
+      27,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      29
+     ]
+    },
+    {
+     "block": [
+      38,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      31
+     ]
+    },
+    {
+     "block": [
+      72,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      31
+     ]
+    },
+    {
+     "block": [
+      43,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      44,
+      32
+     ]
+    },
+    {
+     "block": [
+      45,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      32
+     ]
+    },
+    {
+     "block": [
+      51,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      32
+     ]
+    },
+    {
+     "block": [
+      53,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      54,
+      32
+     ]
+    },
+    {
+     "block": [
+      55,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      56,
+      32
+     ]
+    },
+    {
+     "block": [
+      57,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      32
+     ]
+    },
+    {
+     "block": [
+      65,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      32
+     ]
+    },
+    {
+     "block": [
+      67,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      68,
+      32
+     ]
+    },
+    {
+     "block": [
+      69,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      70,
+      32
+     ]
+    },
+    {
+     "block": [
+      54,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      55,
+      33
+     ]
+    },
+    {
+     "block": [
+      56,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      57,
+      33
+     ]
+    },
+    {
+     "block": [
+      64,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      65,
+      33
+     ]
+    },
+    {
+     "block": [
+      45,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      34
+     ]
+    },
+    {
+     "block": [
+      55,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      56,
+      34
+     ]
+    },
+    {
+     "block": [
+      63,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      64,
+      34
+     ]
+    },
+    {
+     "block": [
+      65,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      34
+     ]
+    },
+    {
+     "block": [
+      50,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      51,
+      35
+     ]
+    },
+    {
+     "block": [
+      54,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      55,
+      35
+     ]
+    },
+    {
+     "block": [
+      56,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      57,
+      35
+     ]
+    },
+    {
+     "block": [
+      58,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      59,
+      35
+     ]
+    },
+    {
+     "block": [
+      37,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      36
+     ]
+    },
+    {
+     "block": [
+      41,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      42,
+      36
+     ]
+    },
+    {
+     "block": [
+      43,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      44,
+      36
+     ]
+    },
+    {
+     "block": [
+      51,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      36
+     ]
+    },
+    {
+     "block": [
+      57,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      36
+     ]
+    },
+    {
+     "block": [
+      65,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      36
+     ]
+    },
+    {
+     "block": [
+      67,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      68,
+      36
+     ]
+    },
+    {
+     "block": [
+      69,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      70,
+      36
+     ]
+    },
+    {
+     "block": [
+      71,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      36
+     ]
+    },
+    {
+     "block": [
+      42,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      37
+     ]
+    },
+    {
+     "block": [
+      46,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      47,
+      37
+     ]
+    },
+    {
+     "block": [
+      48,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      37
+     ]
+    },
+    {
+     "block": [
+      62,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      63,
+      37
+     ]
+    },
+    {
+     "block": [
+      66,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      67,
+      37
+     ]
+    },
+    {
+     "block": [
+      68,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      69,
+      37
+     ]
+    },
+    {
+     "block": [
+      72,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-04",
+   "datei": "varianten/verzerrt-04.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 18,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      59,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      60,
+      2
+     ]
+    },
+    {
+     "block": [
+      65,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      2
+     ]
+    },
+    {
+     "block": [
+      40,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      41,
+      3
+     ]
+    },
+    {
+     "block": [
+      52,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      53,
+      3
+     ]
+    },
+    {
+     "block": [
+      62,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      63,
+      5
+     ]
+    },
+    {
+     "block": [
+      37,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      10
+     ]
+    },
+    {
+     "block": [
+      70,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      11
+     ]
+    },
+    {
+     "block": [
+      72,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      19
+     ]
+    },
+    {
+     "block": [
+      71,
+      20,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      22
+     ]
+    },
+    {
+     "block": [
+      37,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      24
+     ]
+    },
+    {
+     "block": [
+      70,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      27
+     ]
+    },
+    {
+     "block": [
+      70,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      31
+     ]
+    },
+    {
+     "block": [
+      52,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      53,
+      33
+     ]
+    },
+    {
+     "block": [
+      47,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      48,
+      34
+     ]
+    },
+    {
+     "block": [
+      53,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      54,
+      34
+     ]
+    },
+    {
+     "block": [
+      69,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      70,
+      34
+     ]
+    },
+    {
+     "block": [
+      40,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      41,
+      35
+     ]
+    },
+    {
+     "block": [
+      48,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      35
+     ]
+    },
+    {
+     "block": [
+      68,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      69,
+      35
+     ]
+    },
+    {
+     "block": [
+      72,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      35
+     ]
+    },
+    {
+     "block": [
+      53,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      54,
+      36
+     ]
+    },
+    {
+     "block": [
+      60,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      61,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-04_m",
+   "datei": "varianten/verzerrt-04_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 21,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      45,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      2
+     ]
+    },
+    {
+     "block": [
+      38,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      3
+     ]
+    },
+    {
+     "block": [
+      56,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      57,
+      3
+     ]
+    },
+    {
+     "block": [
+      61,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      62,
+      4
+     ]
+    },
+    {
+     "block": [
+      67,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      68,
+      4
+     ]
+    },
+    {
+     "block": [
+      48,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      5
+     ]
+    },
+    {
+     "block": [
+      38,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      11
+     ]
+    },
+    {
+     "block": [
+      37,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      16
+     ]
+    },
+    {
+     "block": [
+      39,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      26
+     ]
+    },
+    {
+     "block": [
+      39,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      28
+     ]
+    },
+    {
+     "block": [
+      71,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      30
+     ]
+    },
+    {
+     "block": [
+      37,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      32
+     ]
+    },
+    {
+     "block": [
+      47,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      48,
+      32
+     ]
+    },
+    {
+     "block": [
+      42,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      33
+     ]
+    },
+    {
+     "block": [
+      48,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      33
+     ]
+    },
+    {
+     "block": [
+      58,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      59,
+      33
+     ]
+    },
+    {
+     "block": [
+      39,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      34
+     ]
+    },
+    {
+     "block": [
+      51,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      34
+     ]
+    },
+    {
+     "block": [
+      61,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      62,
+      34
+     ]
+    },
+    {
+     "block": [
+      46,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      47,
+      35
+     ]
+    },
+    {
+     "block": [
+      52,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      53,
+      35
+     ]
+    },
+    {
+     "block": [
+      60,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      61,
+      35
+     ]
+    },
+    {
+     "block": [
+      64,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      65,
+      35
+     ]
+    },
+    {
+     "block": [
+      66,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      67,
+      35
+     ]
+    },
+    {
+     "block": [
+      55,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      56,
+      36
+     ]
+    },
+    {
+     "block": [
+      64,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      65,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-07",
+   "datei": "varianten/verzerrt-07.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 24,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      37,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      2
+     ]
+    },
+    {
+     "block": [
+      63,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      64,
+      2
+     ]
+    },
+    {
+     "block": [
+      53,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      54,
+      4
+     ]
+    },
+    {
+     "block": [
+      59,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      60,
+      4
+     ]
+    },
+    {
+     "block": [
+      44,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      45,
+      5
+     ]
+    },
+    {
+     "block": [
+      46,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      47,
+      5
+     ]
+    },
+    {
+     "block": [
+      54,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      55,
+      5
+     ]
+    },
+    {
+     "block": [
+      68,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      69,
+      5
+     ]
+    },
+    {
+     "block": [
+      72,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      11
+     ]
+    },
+    {
+     "block": [
+      38,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      17
+     ]
+    },
+    {
+     "block": [
+      37,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      18
+     ]
+    },
+    {
+     "block": [
+      38,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      19
+     ]
+    },
+    {
+     "block": [
+      39,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      20
+     ]
+    },
+    {
+     "block": [
+      38,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      23
+     ]
+    },
+    {
+     "block": [
+      70,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      23
+     ]
+    },
+    {
+     "block": [
+      70,
+      23,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      25
+     ]
+    },
+    {
+     "block": [
+      71,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      26
+     ]
+    },
+    {
+     "block": [
+      41,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      42,
+      32
+     ]
+    },
+    {
+     "block": [
+      63,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      64,
+      32
+     ]
+    },
+    {
+     "block": [
+      71,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      32
+     ]
+    },
+    {
+     "block": [
+      38,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      33
+     ]
+    },
+    {
+     "block": [
+      44,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      45,
+      33
+     ]
+    },
+    {
+     "block": [
+      62,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      63,
+      33
+     ]
+    },
+    {
+     "block": [
+      37,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      34
+     ]
+    },
+    {
+     "block": [
+      41,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      42,
+      34
+     ]
+    },
+    {
+     "block": [
+      59,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      60,
+      34
+     ]
+    },
+    {
+     "block": [
+      67,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      68,
+      34
+     ]
+    },
+    {
+     "block": [
+      71,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      34
+     ]
+    },
+    {
+     "block": [
+      38,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      37
+     ]
+    },
+    {
+     "block": [
+      40,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      41,
+      37
+     ]
+    },
+    {
+     "block": [
+      50,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      51,
+      37
+     ]
+    },
+    {
+     "block": [
+      56,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      57,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-07_m",
+   "datei": "varianten/verzerrt-07_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 27,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      55,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      56,
+      2
+     ]
+    },
+    {
+     "block": [
+      58,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      59,
+      3
+     ]
+    },
+    {
+     "block": [
+      62,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      63,
+      3
+     ]
+    },
+    {
+     "block": [
+      64,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      65,
+      3
+     ]
+    },
+    {
+     "block": [
+      72,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      3
+     ]
+    },
+    {
+     "block": [
+      47,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      48,
+      4
+     ]
+    },
+    {
+     "block": [
+      57,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      4
+     ]
+    },
+    {
+     "block": [
+      69,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      70,
+      4
+     ]
+    },
+    {
+     "block": [
+      38,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      39,
+      5
+     ]
+    },
+    {
+     "block": [
+      60,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      61,
+      5
+     ]
+    },
+    {
+     "block": [
+      70,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      5
+     ]
+    },
+    {
+     "block": [
+      72,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      7
+     ]
+    },
+    {
+     "block": [
+      71,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      10
+     ]
+    },
+    {
+     "block": [
+      71,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      12
+     ]
+    },
+    {
+     "block": [
+      39,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      40,
+      14
+     ]
+    },
+    {
+     "block": [
+      70,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      21
+     ]
+    },
+    {
+     "block": [
+      71,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      72,
+      28
+     ]
+    },
+    {
+     "block": [
+      37,
+      28,
+      3,
+      3
+     ],
+     "fusskachel": [
+      38,
+      30
+     ]
+    },
+    {
+     "block": [
+      59,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      60,
+      32
+     ]
+    },
+    {
+     "block": [
+      61,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      62,
+      32
+     ]
+    },
+    {
+     "block": [
+      46,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      47,
+      33
+     ]
+    },
+    {
+     "block": [
+      72,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      73,
+      33
+     ]
+    },
+    {
+     "block": [
+      43,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      44,
+      34
+     ]
+    },
+    {
+     "block": [
+      49,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      50,
+      34
+     ]
+    },
+    {
+     "block": [
+      47,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      48,
+      36
+     ]
+    },
+    {
+     "block": [
+      70,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      71,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-00",
+   "datei": "varianten/wiese-00.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 30,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      1,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      2
+     ]
+    },
+    {
+     "block": [
+      34,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      3
+     ]
+    },
+    {
+     "block": [
+      3,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      4
+     ]
+    },
+    {
+     "block": [
+      12,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      5
+     ]
+    },
+    {
+     "block": [
+      2,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      7
+     ]
+    },
+    {
+     "block": [
+      34,
+      5,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      7
+     ]
+    },
+    {
+     "block": [
+      36,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      27
+     ]
+    },
+    {
+     "block": [
+      0,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      31
+     ]
+    },
+    {
+     "block": [
+      21,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      22,
+      32
+     ]
+    },
+    {
+     "block": [
+      25,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      26,
+      32
+     ]
+    },
+    {
+     "block": [
+      29,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      32
+     ]
+    },
+    {
+     "block": [
+      31,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      32,
+      32
+     ]
+    },
+    {
+     "block": [
+      35,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      32
+     ]
+    },
+    {
+     "block": [
+      19,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      20,
+      34
+     ]
+    },
+    {
+     "block": [
+      21,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      22,
+      34
+     ]
+    },
+    {
+     "block": [
+      31,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      32,
+      34
+     ]
+    },
+    {
+     "block": [
+      2,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      35
+     ]
+    },
+    {
+     "block": [
+      28,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      29,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-00_m",
+   "datei": "varianten/wiese-00_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 33,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      11,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      12,
+      2
+     ]
+    },
+    {
+     "block": [
+      13,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      14,
+      2
+     ]
+    },
+    {
+     "block": [
+      35,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      2
+     ]
+    },
+    {
+     "block": [
+      2,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      3
+     ]
+    },
+    {
+     "block": [
+      20,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      21,
+      3
+     ]
+    },
+    {
+     "block": [
+      22,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      23,
+      3
+     ]
+    },
+    {
+     "block": [
+      5,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      6,
+      4
+     ]
+    },
+    {
+     "block": [
+      7,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      8,
+      4
+     ]
+    },
+    {
+     "block": [
+      15,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      4
+     ]
+    },
+    {
+     "block": [
+      31,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      32,
+      4
+     ]
+    },
+    {
+     "block": [
+      18,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      19,
+      5
+     ]
+    },
+    {
+     "block": [
+      36,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      5
+     ]
+    },
+    {
+     "block": [
+      3,
+      4,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      6
+     ]
+    },
+    {
+     "block": [
+      36,
+      9,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      11
+     ]
+    },
+    {
+     "block": [
+      0,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      15
+     ]
+    },
+    {
+     "block": [
+      35,
+      14,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      16
+     ]
+    },
+    {
+     "block": [
+      36,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      19
+     ]
+    },
+    {
+     "block": [
+      3,
+      22,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      24
+     ]
+    },
+    {
+     "block": [
+      1,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      32
+     ]
+    },
+    {
+     "block": [
+      19,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      20,
+      32
+     ]
+    },
+    {
+     "block": [
+      0,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      33
+     ]
+    },
+    {
+     "block": [
+      4,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      5,
+      33
+     ]
+    },
+    {
+     "block": [
+      12,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      33
+     ]
+    },
+    {
+     "block": [
+      13,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      14,
+      34
+     ]
+    },
+    {
+     "block": [
+      36,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      35
+     ]
+    },
+    {
+     "block": [
+      3,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      36
+     ]
+    },
+    {
+     "block": [
+      9,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      36
+     ]
+    },
+    {
+     "block": [
+      19,
+      34,
+      3,
+      3
+     ],
+     "fusskachel": [
+      20,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-11",
+   "datei": "varianten/wiese-11.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 36,
+    "y": 3,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      17,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      18,
+      2
+     ]
+    },
+    {
+     "block": [
+      33,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      34,
+      2
+     ]
+    },
+    {
+     "block": [
+      0,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      3
+     ]
+    },
+    {
+     "block": [
+      24,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      25,
+      3
+     ]
+    },
+    {
+     "block": [
+      1,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      4
+     ]
+    },
+    {
+     "block": [
+      6,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      5
+     ]
+    },
+    {
+     "block": [
+      24,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      25,
+      5
+     ]
+    },
+    {
+     "block": [
+      35,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      8
+     ]
+    },
+    {
+     "block": [
+      36,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      13
+     ]
+    },
+    {
+     "block": [
+      2,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      15
+     ]
+    },
+    {
+     "block": [
+      36,
+      13,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      15
+     ]
+    },
+    {
+     "block": [
+      0,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      17
+     ]
+    },
+    {
+     "block": [
+      34,
+      15,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      17
+     ]
+    },
+    {
+     "block": [
+      3,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      20
+     ]
+    },
+    {
+     "block": [
+      0,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      1,
+      21
+     ]
+    },
+    {
+     "block": [
+      2,
+      19,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      21
+     ]
+    },
+    {
+     "block": [
+      34,
+      21,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      23
+     ]
+    },
+    {
+     "block": [
+      1,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      26
+     ]
+    },
+    {
+     "block": [
+      35,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      28
+     ]
+    },
+    {
+     "block": [
+      2,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      31
+     ]
+    },
+    {
+     "block": [
+      28,
+      31,
+      3,
+      3
+     ],
+     "fusskachel": [
+      29,
+      33
+     ]
+    },
+    {
+     "block": [
+      20,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      21,
+      35
+     ]
+    },
+    {
+     "block": [
+      24,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      25,
+      35
+     ]
+    },
+    {
+     "block": [
+      10,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      11,
+      37
+     ]
+    },
+    {
+     "block": [
+      24,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      25,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-11_m",
+   "datei": "varianten/wiese-11_m.png",
+   "animation": "baum",
+   "slot_kacheln": {
+    "x": 0,
+    "y": 6,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      7,
+      0,
+      3,
+      3
+     ],
+     "fusskachel": [
+      8,
+      2
+     ]
+    },
+    {
+     "block": [
+      16,
+      1,
+      3,
+      3
+     ],
+     "fusskachel": [
+      17,
+      3
+     ]
+    },
+    {
+     "block": [
+      29,
+      2,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      4
+     ]
+    },
+    {
+     "block": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      5
+     ]
+    },
+    {
+     "block": [
+      3,
+      6,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      8
+     ]
+    },
+    {
+     "block": [
+      34,
+      7,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      9
+     ]
+    },
+    {
+     "block": [
+      35,
+      8,
+      3,
+      3
+     ],
+     "fusskachel": [
+      36,
+      10
+     ]
+    },
+    {
+     "block": [
+      1,
+      10,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      12
+     ]
+    },
+    {
+     "block": [
+      3,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      4,
+      26
+     ]
+    },
+    {
+     "block": [
+      34,
+      29,
+      3,
+      3
+     ],
+     "fusskachel": [
+      35,
+      31
+     ]
+    },
+    {
+     "block": [
+      27,
+      30,
+      3,
+      3
+     ],
+     "fusskachel": [
+      28,
+      32
+     ]
+    },
+    {
+     "block": [
+      1,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      2,
+      34
+     ]
+    },
+    {
+     "block": [
+      29,
+      32,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      34
+     ]
+    },
+    {
+     "block": [
+      12,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      35
+     ]
+    },
+    {
+     "block": [
+      22,
+      33,
+      3,
+      3
+     ],
+     "fusskachel": [
+      23,
+      35
+     ]
+    },
+    {
+     "block": [
+      2,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      3,
+      37
+     ]
+    },
+    {
+     "block": [
+      26,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      27,
+      37
+     ]
+    },
+    {
+     "block": [
+      32,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      33,
+      37
+     ]
+    },
+    {
+     "block": [
+      36,
+      35,
+      3,
+      3
+     ],
+     "fusskachel": [
+      37,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-00",
+   "datei": "varianten/innen-00.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 0,
+    "y": 9,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      83,
+      9,
+      4,
+      3
+     ],
+     "fusskachel": [
+      84,
+      11
+     ]
+    },
+    {
+     "block": [
+      97,
+      25,
+      4,
+      3
+     ],
+     "fusskachel": [
+      98,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-00_m",
+   "datei": "varianten/innen-00_m.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 4,
+    "y": 9,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      97,
+      9,
+      4,
+      3
+     ],
+     "fusskachel": [
+      98,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-15",
+   "datei": "varianten/verzerrt-15.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 8,
+    "y": 9,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      53,
+      13,
+      4,
+      3
+     ],
+     "fusskachel": [
+      54,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-15_m",
+   "datei": "varianten/verzerrt-15_m.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 12,
+    "y": 9,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      64,
+      12,
+      4,
+      3
+     ],
+     "fusskachel": [
+      65,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-05",
+   "datei": "varianten/wiese-05.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 16,
+    "y": 9,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 4,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      25,
+      25,
+      4,
+      3
+     ],
+     "fusskachel": [
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-05",
+   "datei": "varianten/innen-05.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 20,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      91,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      91,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-10",
+   "datei": "varianten/innen-10.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 23,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      87,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      88,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-10_m",
+   "datei": "varianten/innen-10_m.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 26,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      95,
+      11,
+      3,
+      3
+     ],
+     "fusskachel": [
+      96,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-12",
+   "datei": "varianten/innen-12.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 29,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      94,
+      24,
+      3,
+      3
+     ],
+     "fusskachel": [
+      94,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-00",
+   "datei": "varianten/verzerrt-00.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 32,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      49,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      49,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-01",
+   "datei": "varianten/verzerrt-01.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 35,
+    "y": 9,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      66,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      66,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-02",
+   "datei": "varianten/verzerrt-02.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 0,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      58,
+      25,
+      3,
+      3
+     ],
+     "fusskachel": [
+      58,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-03",
+   "datei": "varianten/verzerrt-03.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 3,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      43,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-04",
+   "datei": "varianten/verzerrt-04.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 6,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      43,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      43,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-06",
+   "datei": "varianten/verzerrt-06.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 9,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      52,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      52,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/verzerrt-07",
+   "datei": "varianten/verzerrt-07.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 12,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      46,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      46,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-00",
+   "datei": "varianten/wiese-00.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 15,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      7,
+      17,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-01",
+   "datei": "varianten/wiese-01.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 18,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      13,
+      12,
+      3,
+      3
+     ],
+     "fusskachel": [
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-03",
+   "datei": "varianten/wiese-03.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 21,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      30,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      30,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-04",
+   "datei": "varianten/wiese-04.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 24,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      7,
+      18,
+      3,
+      3
+     ],
+     "fusskachel": [
+      7,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-10",
+   "datei": "varianten/wiese-10.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 27,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      16,
+      26,
+      3,
+      3
+     ],
+     "fusskachel": [
+      16,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-11",
+   "datei": "varianten/wiese-11.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 30,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      10,
+      16,
+      3,
+      3
+     ],
+     "fusskachel": [
+      10,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-02",
+   "datei": "varianten/wiese-02.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 33,
+    "y": 12,
+    "breite": 2,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 2,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      18,
+      13,
+      2,
+      3
+     ],
+     "fusskachel": [
+      18,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-02_m",
+   "datei": "varianten/wiese-02_m.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 35,
+    "y": 12,
+    "breite": 2,
+    "hoehe": 3
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 2,
+    "hoehe": 3
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      29,
+      12,
+      2,
+      3
+     ],
+     "fusskachel": [
+      29,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/wiese-08",
+   "datei": "varianten/wiese-08.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 37,
+    "y": 12,
+    "breite": 3,
+    "hoehe": 2
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 3,
+    "hoehe": 2
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      22,
+      26,
+      3,
+      2
+     ],
+     "fusskachel": [
+      22,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k56/innen-03",
+   "datei": "varianten/innen-03.png",
+   "animation": null,
+   "slot_kacheln": {
+    "x": 0,
+    "y": 15,
+    "breite": 2,
+    "hoehe": 2
+   },
+   "objektblock_im_slot": {
+    "x": 0,
+    "y": 0,
+    "breite": 2,
+    "hoehe": 2
+   },
+   "fundstellen_karte": [
+    {
+     "block": [
+      83,
+      20,
+      2,
+      2
+     ],
+     "fusskachel": [
+      83,
+      21
+     ]
+    },
+    {
+     "block": [
+      102,
+      19,
+      2,
+      2
+     ],
+     "fusskachel": [
+      102,
+      20
+     ]
+    }
+   ]
+  }
+ ]
+}

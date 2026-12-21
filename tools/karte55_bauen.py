@@ -175,6 +175,7 @@ def bauen(frame=None, speichern=True):
                 n += 1
     lvl = np.full((Hp, Wp), 2, np.uint8)
     rest = guertel
+    lvl[rest] = 9                                                       # Baumguertel nicht begehbar (Kollision)
     if speichern and frame is None:
         np.save(os.path.join(KARTE, 'pixelhoehe.npy'), lvl)
         np.save(os.path.join(KARTE, 'wasser.npy'), np.packbits(np.zeros((Hp, Wp), bool)))

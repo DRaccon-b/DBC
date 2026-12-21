@@ -211,6 +211,7 @@ def bauen(frame=None, speichern=True):
     guertel = gross(np.isin(kl, list('huk')))
     gesperrt = guertel | seem | rm | pm
     lvl = np.full((Hp, Wp), 2, np.uint8)
+    lvl[guertel | rm | pm] = 9                                          # Guertel, Risse, Abgruende nicht begehbar
     if speichern and frame is None:
         np.save(os.path.join(KARTE, 'pixelhoehe.npy'), lvl)
         np.save(os.path.join(KARTE, 'wasser.npy'), np.packbits(seem))
