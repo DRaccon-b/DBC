@@ -1,0 +1,465 @@
+RULES FOR MAP BUILDING (16x16 top-down, handheld RPG style)
+English translation of CLAUDE.md
+
+These rules apply to EVERY map and every tileset in this repository. Before a map is finished,
+every rule is checked one by one.
+
+
+====================================================================================================
+USER'S BASIC RULES
+====================================================================================================
+
+1. Grid: Everything is arranged on a 16x16 grid.
+   1b. Whenever possible, centered: object in the smallest tile block, horizontally centered, foot flush
+       with the bottom tile edge.
+
+2. Stairs and transitions are always checked and improved 3 times (look at them zoomed in, pixel by pixel:
+   connection at top/bottom, side walls, edges, path fits the stairs exactly, no gaps or stray pixels).
+
+3. Reuse first: First check whether objects from other maps fit (assets/objekte/karte0X/).
+   3b. If there are too few, new ones are generated (PixelLab, tools/pixellab_objekte.py).
+
+4. Base / collision: Objects larger than 16x16 (trees, columns, rocks ...) usually have a base in their
+   bottom tile row -> the player can NOT walk over it there. The upper part can be walked through because
+   the tile covers it (overlay layer).
+
+5. Single placed trees need companions:
+   5a. another tree plus 1-2 objects that fit the map, preferably two tiles tall, so that one of them covers
+       the base of the tree, OR
+   5b. 2-3 objects that follow this rule.
+   5c. If there is too little variety, new objects may be created - ideally for other map types too
+       (grass, stone, desert, snow ...).
+   5d. Companions at the trunk (only for trees inside the map, not for the forest edge):
+       - In front of the trunk only objects that are 2 tiles tall (e.g. mossy rocks, flower bushes). They stand
+         one tile lower than the tree, so that only their top tile covers the trunk.
+       - Behind the leaves, rocks may stand one row higher; the crown partly covers them (they are drawn
+         before the tree).
+       - Nothing at trunk height: in the trunk row of the tree, and directly above and below it (one tile left
+         and right of it), no free decoration is placed - otherwise it lies on the trunk.
+       - Companions of one tree do not overlap each other (rock in front of the trunk -> no extra corner flower).
+       - Vary instead of making everything the same: sometimes a rock in front of the trunk, sometimes a rock
+         behind the leaves, sometimes both.
+
+6. Paths are never just straight and don't have to be continuous: diagonals allowed, natural curves, a path
+   may also break off and continue later.
+   6b. All ground edges at 45 degrees (user, map 31; extended to all ground types): This applies not only to
+       paths but to every ground edge (grass, sand, earth, plaza, water, mud, snow ...) - always on the 16 grid
+       with 45-degree slopes (karte04_bauen.RASTER45 = True). Paths in detail: the course of a path may curve,
+       but its edges follow the tile grid with 45-degree slopes at the corners (beveled tile steps) - no round
+       free-form curves. At stairs the path also runs at 45 degrees onto the exact stair width.
+       Reference the user found "perfect": karte31_bauen.weg_rund - course as a curve rasterized onto tiles, the
+       tile mask (including adjacent plazas/stairs) blurred with Gauss 5 px and cut at 50 %.
+
+7. Shadows never extend over edges (cliffs, walls, water) or over other objects.
+
+8. Trees overlap only at their outer tile columns: (DO NOT apply for now - the user discarded the tree changes
+   on maps 01 and 05; trees stay as in the respective template/v1.0)
+   - A tree that is 3 or more tiles wide may overlap a neighbouring tree only with its outermost left or right
+     column - the inner columns stay free.
+   - A tree that is 1-2 tiles wide does not overlap at all - such trees stand next to each other.
+   - Exception dense forest: there trees may overlap with up to two outer columns per side; at least one column
+     of each tree stays free.
+   - The base rule (4) also applies here: the bases (bottom tile row) of two trees never overlap.
+
+
+====================================================================================================
+FINAL CHECK (MANDATORY)
+====================================================================================================
+
+When a map seems finished: check it completely once more for pixel errors and logic errors (look at zoomed-in
+crops, not just the overall view).
+
+- Physics/realism: Real conditions apply. Example: a rock that stands two levels under water and sticks out
+  above the surface cannot look the same size as the same rock standing only one level under water. Heights,
+  water levels, light and shadows must match each other.
+- Draw order (layer logic): Every effect drawn over a surface (foam, surf, waves, light reflections, fog, snow,
+  particles) may only cover what physically lies beneath it. Whatever sticks out of the water, fog or snow (rock
+  tips, posts, piers, plants, objects) always lies on top. Mandatory check: after every new or changed effect,
+  look zoomed in at all places where it meets rocks or objects - in the still image AND in at least three
+  animation frames (effects move).
+- Occlusion by heights: An object on lower ground never sticks out over a higher plateau beside it - the
+  mountain stands in front and cuts the object off. Only if the cliff lies behind the object (north) may it
+  stand in front of the wall.
+
+
+====================================================================================================
+PROVEN RULES FROM PREVIOUS ROUNDS
+====================================================================================================
+
+- Frontal view: Objects seen straight from the front, not diagonal/isometric (PixelLab prompt with the frontal
+  suffix "perfectly straight front elevation view ...").
+- Light comes from the top left; shadows only on the ground.
+- No overlaps: Objects do not touch each other unintentionally (pixel check with 2 px spacing). Intended
+  covering only for companion objects in front of a base (rule 5).
+- Wall rule: The bottom two tile rows of an object never lie on a rock wall or edge. Upper rows may stick out
+  in front of the wall.
+- Embedding: Trees, rocks, crystals etc. get tufts/flowers at the corners of their base so that they sit in the
+  ground. In snow use snow variants.
+- Animation: Only what really moves (water, fire, plants in the wind, glow). Never animate stones or stone
+  surfaces. Discord GIF under 10 MB.
+- At most 4 animation frames (new rule from map 15): Every animation runs with at most 4 frames.
+- Sway only the moving part: If something is animated as waving (e.g. a flag, a banner, a cloth), only the cloth
+  moves - never the object it is attached to (mast, pole, stand of wood, metal etc. stays completely still).
+  So don't bend the whole sprite, animate only the cloth pixels.
+- Tilesets: Static tileset with everything; animated tileset only with the animated parts at exactly the same
+  position. Cleanly ordered in groups (like classic handheld tilesets: surface, edges, inner corners, objects).
+  Ground transitions as combinable corner tiles with clean, round edges.
+- Water follows physics: Never just put waterfalls on a wall - at the top they need a source (pond/stream), at
+  the bottom an outflow (stream, lake). If a stream crosses a path, a bridge goes there.
+- Side plateau edges: Vertical (side) edges of plateaus only as a narrow border (outline + light shadow), no
+  visible side wall made of tiles. Fronts (south) remain real cliffs.
+- Lying objects cast flat shadows: Branches, bones etc. cast the shadow over their whole shape (slightly offset
+  to the bottom right), not like standing objects only from the foot point.
+- No rows: Never place decoration in rows next to each other - irregular, with gaps, rather a bit less clutter.
+- Large objects first: First place large trees, servers, crystals etc., then small stuff into the gaps -
+  otherwise there is no room left for large things. For trees only the bottom two rows must stand on suitable
+  ground.
+- Use the map's tree species: New tree species only if they fit the style of the map; existing snow trees of a
+  snow map take priority over recoloured trees from other maps.
+- Improve instead of replace: If an object is basically liked and only has errors (e.g. unclean edges), it is
+  repaired - not swapped for another one.
+- Transitions at structures in the wall: Caves, gates etc. in a cliff get a tree or bush on the left/right as a
+  transition to the wall.
+- Preview first: Show changes first as a preview image (crop); GIF and ZIP only when the user is satisfied.
+- Occlusion by buildings: Like with heights: walls, roofs and facades of a building stand in front of objects
+  that stand next to it on the ground, and cut them off.
+- Occlusion only where it is correct: Objects whose foot stands at or on the plateau, and forest edges, are never
+  cut off - otherwise tiles are missing at the edge of trees.
+- Shadows stay on their height level: A shadow only falls onto the level on which the object's foot stands
+  (canyon, ground, plateau) - never over cliff walls, canyon rims or plateau edges.
+- Align identical objects flush: Related objects of the same kind (e.g. reactor pods below each other) stand at
+  the same height or alignment as their neighbours.
+- Check sprites for cut edges: Repair straight cut-off crown or object edges and loose stray pixels in the
+  sprite itself (complete them round), don't just change the placement.
+- Machine animation: Running machines: smoke rises exactly from the pipe openings (drifting with the wind),
+  lamps/displays pulse, the housing shakes slightly (1 px) - feet and cables on the ground stay fixed. For
+  mirrored objects the animation points are mirrored too.
+- Buildings with a roof: Houses, crypts, chapels etc. never flat as a pure facade - roof surfaces and ridge
+  visible from slightly above (like the houses on map 06).
+- Gates at stairs: Double-winged gates/grilles are split: one wing each to the left and right at the foot of the
+  stairs, foot at the height of the stair foot, the wing sticks out in front of the cliff the stairs lie on.
+- Symmetric plazas: Pairs on a plaza in front of a structure (statues, banners, lanterns, columns) stand exactly
+  mirror-symmetric to the axis of the structure.
+- Buildings stand entirely on land: Not only the foot but the whole area of a building (including back wall and
+  roof) lies over land, with at least one tile of beach to the water. Intended exceptions (pavilion at the pond)
+  are explicitly marked.
+- Shadows start directly at the object: The contact shadow lies directly at the foot. Everything drawn after the
+  shadow at the foot (sand drift, ground base, tufts) is shaded along with it - never paint bright over it.
+- Shadows follow the object's shape: No horizontal bar under the object. The contact shadow follows the real foot
+  shape (without the ground-base sand mound), the cast shadow is the silhouette of the object, laid diagonally
+  to the bottom right and squashed to only about half, so that arms, crowns and posts stay recognisable.
+- Behind buildings: Objects that deliberately stand behind a building (e.g. palms) are explicitly marked as
+  "behind" and are always drawn before the building - even if they end up in the same row after snapping.
+- Open passages: Gates, arches and portals without a door have a transparent passage - ground and carpet run
+  visibly through, never a dark area.
+- Axes in rooms: Structures on a room or carpet axis (gates, portal, organ, altar, carpet medallion) stand exactly
+  on the middle of the carpet or frame. This takes precedence over rule 1b; pairs are mirrored on the same axis.
+- Fixed rhythm: Recurring building parts (towers, banners, wall pillars) stand at equal distances, symmetric to
+  the gate; banners centered between the towers, pillars in the same grid.
+  Wall pillars lie symmetric to the axis of the respective wall or room; every window/banner hangs centered in a
+  field between two pillars (never on a pillar), wall objects of the same kind at exactly the same height (map 32).
+- Wall objects hang freely: Windows, banners, pictures and torches at original size on the wall surface - with
+  distance to the wall top, lower edge above the ledge, without ground mound and without ground shadow.
+- Rooms with a function: Interiors get a recognisable purpose (library, throne, dining hall, ritual hall) instead
+  of uniform rows of columns; small stuff never lies on or directly next to carpets.
+- Never put a sprite with a built-in background (piece of wall, tiles) freely on the ground.
+- Animate fire and light: Everything with flame, embers or glow is animated; with fire the flames themselves move
+  (flicker, stretch), not just the brightness. Portals rotate their swirl. After the GIF export, check that every
+  animated object really moves in the GIF.
+- Rock instead of bend: Rocking animals, swings, balloons etc. tilt as a whole around their fixed pivot (spring,
+  chain, knot) - the sprite is never bent or sheared.
+- Glow only for real light sources: Lamps, fire, crystals glow; clocks, dials, bright walls never. For partial
+  animations (clock hand, bell ...) change only exactly that part, don't brighten anything around it.
+- Don't copy protected designs: References (e.g. to the DigiDestined) through colours, number and arrangement -
+  never through faithful crests, logos or symbols.
+- PixelLab object creator only: New objects are created exclusively with the object creator
+  (create-1-direction-object, at most 256 px) - not with the Pro generator (generate-image-v2) or Pixflux for
+  larger images.
+  - Exception (user, map 25): Objects that must be larger than 256 px (e.g. the ship in Sunset Bay) may be created
+    with the Pro generator (tools/pixellab_gross.py): template crop as subject reference (protected symbols painted
+    over first), an existing map object as style reference, then remove parts that were drawn in by mistake.
+- Complete buildings: Generated buildings must be entirely in the image - roof with all corners, both side walls,
+  base; nothing cut off (generate with margin). If a good building does not fit its area, the map is adapted to
+  the building (move area, streets) - the building is not cropped or patched.
+- Decoration patches with distance: Sand patches, earth patches etc. around objects (e.g. sand around palms on
+  lawn) never touch street or sidewalk tiles; they stay a few pixels away on their own surface.
+- Nothing on paths: Objects never stand with their foot on path or paving tiles (check when placing). Exceptions:
+  fountains etc. in the middle of plazas, flat leaves.
+- Never scale down (user, map 52): Sprites are never shrunk (no resize to a smaller size) - if the right size is
+  missing, the object is regenerated directly at the target size with PixelLab (size 32/48/64 ...). Shrunk
+  sprites look coarse and don't fit the style.
+- Recolour generated sprites: If PixelLab delivers colours that don't fit the map, stone/roof/wood are recoloured
+  to the palette of the map or of an existing model object (brightness -> model colour, map 32: tower, columns).
+  Glowing parts, windows and cloth keep their colour.
+- Solid walls: Every wall has a cover on top (cover slabs with light/shadow edge) and in front of it a wall face
+  with a shadow joint under the cover, a foot edge and a ground shadow. The cover is equally wide everywhere -
+  also at steps.
+- Matching passages: Wall passage, path/pier and carpet are equally wide and lie on the same axis.
+- Determine the center exactly: For round or symmetric plazas/arenas, compute the axis from the area (if
+  necessary on the tile edge); ring, center, runes etc. sit exactly on it (check mirrored against the class grid).
+- No repetition: Never put the same decoration motifs next to each other; draw scattered decoration without
+  repetition as long as the supply lasts.
+- Subtle small stuff: Rather scattered leaves, petals, twigs and a few tufts than full areas. Small plants only
+  cast a contact shadow.
+- Ruin logic: In decayed places columns, candelabras etc. are reduced and lie broken on the ground (fallen over,
+  broken off) instead of intact in rows.
+- Teleporter and spawn fields free: No scattered decoration in their surroundings (including flanking objects).
+- Floating objects: No ground shadow, 1 px up-and-down with its own timing, distance to platforms and cracks;
+  surreal effect through motifs, shimmer and afterimage.
+- Views into other maps: Cracks/windows into other maps show crops at the same scale from the real map and are
+  animated from its animation; the crack edge lies on the 45-degree grid (like rule 6b).
+- Ask first if unclear: For ambiguous wishes briefly ask (e.g. which variant is meant), otherwise implement without
+  hesitation.
+- Workflow: Commit and push every change, send images/GIFs to the user, explain in German.
+
+
+====================================================================================================
+CHECKLIST: COMMON MISTAKES (from user corrections and the agent review)
+====================================================================================================
+
+Check point by point before every delivery (zoomed in, still image and several animation frames):
+
+- Path <-> stairs/bridge: The path joins at the full stair/bridge width (2 rows before and after each), without
+  a grass strip at the bridge end; no notch in the plateau edge above the stairs (whole stair width at plateau
+  height, front continues straight 2 tiles left/right). Paths in hollows/terraces have stairs of path width at
+  every step edge.
+- Single tiles: no one-tile islands or holes (water, bog, sand patch, depth level) - the 45-degree grid turns
+  them into round dots. At least 2-3 tiles, or match them to their neighbours.
+- Map edge: Never let distance/blur calculations run over the edge (no np.roll, continue the edge) - otherwise
+  foam/shore appears on the opposite edge.
+- Objects: nothing on paving/path/wall top/cliff edge; no overlaps (sign<->fireplace, wagon<->barn,
+  lantern<->silo, net<->net, stone on obelisk); forest trees/rock needles never over teleporters; forest edge
+  never in front of facades; no lanterns inside the ferris wheel/buildings; cars in driving direction; crowns
+  not cut off at the map edge.
+- Pixel-exact placement (map 34): Check free objects against the real image rectangles of all placed objects
+  (2 px spacing, also across different decoration lists), not just the foot tile; benches/furniture with all
+  foot tiles beside the path; place the forest edge AFTER trees/furniture, never over their foot or teleporters,
+  close gaps in the forest edge with bushes (no bare forest floor); scattered decoration only after that, never
+  under forest crowns.
+- Plaza center and furniture (user, map 34): Fountains, monuments etc. stand exactly on the center computed from
+  the plaza area (not on the template tile); benches sparingly - at most one per place or one mirrored pair at
+  the plaza object, never many benches spread around.
+- City (map 35): Check driving direction per sprite by its front/headlights, not by mirroring assumptions (bus and
+  cars may be drawn differently; left-hand traffic); lanterns/furniture never in the exit of stairs and bridges
+  (2 rows free); light glow with licht/licht_box/licht_r only at the lamp head or shop window; place intended
+  companions (bush at the trunk corner) without the 2-px check against their own tree and check that they were
+  placed; remove cut-off marking remnants (< 10 px); buildings taller than in the template: adapt the map.
+- Trees on green strips and ground mound in the city (user, map 35): Trees on narrow green strips/beds stand with
+  their trunk foot on the vertical middle of the strip, not on the lower edge (takes precedence over rule 1b). On
+  sidewalk, paving and asphalt, objects get no ground mound (ohne_wall) - streets have hard edges, nothing from the
+  ground texture is pixelled onto the foot.
+- Check generated buildings for cut edges (user, map 35): After every generation look at the outermost pixel
+  columns and rows - bright wall/pillar material without a dark outline at the image edge means: cut off. The Pro
+  generator often fills the canvas completely (margin in the prompt is ignored); then repair the sprite (add
+  edge/pillar, set outline) instead of using it cut off.
+- Map edge with tree belt (user, map 35): A map never ends directly in nothing/fog/the map edge. All around it is
+  extended by a few tiles and enclosed by a dense tree belt (not walkable, gaps filled with bushes); fog/effects
+  lie only at the very outside on top. Exits run at full path/road width through the belt to the teleporter at
+  the new edge (teleporter centered in the path); streets without an exit end with a curb.
+- Bridges and structures as in the template (user, map 35): Take view and construction from the template (e.g.
+  footbridge in top view: straight stairs on the sidewalks, pillars at the road edge - never stilts in the middle
+  of the road); between zebra crossings, never on them. Wide structures over streets without an automatic shadow
+  bar (schattenlos, if the contact/cast shadow falls as a bar across the road).
+- Never draw new objects yourself (user, map 35): If an object is missing, it is created with PixelLab - not
+  painted by code. For important single objects (bridge, landmark) create several candidates and show them to the
+  user as a preview next to the template to choose from. Repairs to generated sprites (edges, stray pixels) are
+  allowed.
+- Entrances free (map 35): In front of every door there is sidewalk/path on the door axis (gap in the flower bed
+  exactly in front of the entrance); buildings mirrored from halves get an entrance on the axis, seam and noise
+  pixels are removed.
+- City map layout (map 36): Take over asphalt only within the street bands/zebra crossings - otherwise dark
+  template pixels (doors, trunks, shadows) become road notches in the sidewalk. Check building areas in the layout
+  (no entries lost in the comment). Buildings need a sidewalk row in front of the facade, also at the map edge;
+  crowns of the tree belt never stick out over city area, doors or street ends. Shop rows deliberately butt
+  against each other (without 2-px check among each other). Also check reused sprites for cut edges
+  (top/bottom/left/right), remove magenta remnants of the cut-out and dark seam bars under mirrored halves. Trees
+  on paved areas and in the belt only with contact shadow (the stepped cast shadow becomes a rectangle stub on
+  bright paving).
+- Roof/view downwards (map 37): A ring "above another map" shows its real animation reduced (half scale),
+  desaturated with height haze, above it the shadow of the roof and a visibly descending south facade; the ring is
+  void (pixelhoehe 0, blocked). Lower roof areas are separate shadow levels (shadow not over the curb); objects
+  whose foot stands at such an edge are placed so that the pixel under the foot also still lies on their level.
+  Parapet/outline never at the map edge (teleporter exit stays open). Flat grates, cables, hatches are walkable
+  (ebene 0), fan wheels rotate (portal_box with wirbel), generators shake. Grates taller than one tile are placed
+  entirely on their area (not half over the edge); mirror pairs at the axis computed from the rows.
+- Train station (map 38): Tracks lie lower than the platforms (platform front only visible at the south edge, edge
+  with safety line and tactile dots), tracks blocked, level crossings exactly as wide as the brick paths and
+  walkable; nothing on platform edges or guidance strips (check the whole image rectangle, not just the foot).
+  Never take over dark object pixels of the template (vending machines) outside the track bands as track/ground,
+  match 1-tile notches and tips in the paving. Stairways down must be open towards the path (no closed stone
+  frame), with one free row to other areas. Align large sprites (waiting shelters) to the grid by tile width;
+  signs exactly on the axis of their bollard pair. Generated buildings show the roof surface from slightly above
+  (otherwise regenerate); dampen garish glass colours to the palette.
+  Map livelier without collision ballast (user): railway technology (masts, crossbucks, signals, train) into the
+  track bed that is blocked anyway, ground life flat and walkable (ebene 0), open shelters without gebaeude (only
+  the base blocks), no bollard rows. Masts in a fixed rhythm (choose distance/offset with the fewest conflicts),
+  crossbucks as a pair per crossing, contact wire at the height of the pantograph; ground at the belt edge with an
+  embankment to the lower track level.
+- City plaza with landmark (map 39): Building front never directly at road, forest or lawn - place the building
+  one row higher or create a sidewalk row/path in front of the door. Shorten generated high-rises that are too tall
+  by whole storeys (measure the period of the window grid, cut on a storey boundary). If the Pro generator delivers
+  a white instead of a magenta background: cut out from the edge; remove purple/magenta seam rows under mirrored
+  halves. Landmark in the style of the template (modern instead of classicist) - compare candidates. Street ends
+  without an exit need a visible sidewalk/curb row in front of the tree belt; block the tree belt as void
+  (pixelhoehe 0).
+  Integrate new objects into the ground (user: "they look just stuck on"): forecourt at building width with an
+  axis path, ring paving around fountains, terrace under cafe tables, base plaza under sculptures, granite area
+  with access at subway entrances, uniform paving under bridges with stair landings and pillar shadows - computed
+  from the real object positions. For design questions show variants as a preview and let the user choose.
+- Crossroads and crater (map 40): Adapt flower beds and trees from the template to the doors of the new building
+  sprite (door axes free, move the bed if necessary); building backs also need a sidewalk row to the road (shorten
+  the street instead of building over the curb); zebra crossings only of whole stripes; manhole covers never on/at
+  zebra crossings; 16-frame GIF with a shared palette (otherwise asphalt and facades flicker). Craters/furrows as a
+  ground object (drawn first, shadowless, blocked); extend by repeating the middle part at a seamless point; check
+  the tree belt against the real crater pixels (foot only) so that no bare gap remains next to the furrow.
+- Desert with plateaus (map 41): Rock fronts of the template belong at ground level under the plateau edge (bauen
+  draws them); small plateau areas with a front below are real ridges and are not smoothed away. Re-match tips/
+  islands of all ground classes (tile with <= 1 equal neighbour, patches < 6 tiles) after every smoothing; grass
+  ring around ponds at least 2 tiles. Teleporters belong to the area of the surrounding ground (otherwise a sand
+  wedge remains at the plateau corner). Save rock fronts in pixelhoehe as wall (9), otherwise they are walkable in
+  the collision. Companions according to 5d with their own 2-tile-tall sprites, alternating in front of the trunk/
+  behind the crown/at the side, motifs without repetition; dead trees (without crown) get no rock "behind the
+  leaves"; blocked zone around every trunk for all other objects. Sprites whose blades reach lower than the body
+  float (shadow at the blades) - replace them. Pairs with an object in between: shared foot row and axis; if space
+  is short, move the axis instead of searching individually.
+  Decoration on plateaus (user: "too empty"): large motifs with distance and without the same motif nearby, small
+  stuff only on wide plateau areas (otherwise narrow edge strips create a vertical row); companions never in the
+  trunk row (bush-tree-bush looks like a row). Sprites with poles/spikes under the body (tent) get fuss_dy so that
+  the shadow starts at the body.
+- Valley with high plateaus (map 42, template with errors): Add missing rock fronts of the template over height
+  steps; replace wooden gates used as stairs with stone stairs at full width (2 rows of path before/behind).
+  Non-walkable rock rim lies at plateau height (one front per drop, no double walls) and differs by rock texture
+  and its own collision level. Valley strips <= 2 rows under a front and 1-tile sand steps beside plateaus
+  disappear under the front or create wall stubs - match them to plateau/rim; plateau front never directly on the
+  rim (trench without width). Exits exactly as wide as the teleporter (no notches beside it). Huts etc. never on
+  paths: create their own sand plaza beside the path, not at the stair exit. Companions and scattered decoration
+  never on the same foot row next to each other (bush-bush-bush); foot and shadow with distance to path/paving and
+  to the edge below (otherwise a ground mound in a foreign colour).
+  If rim and plateau are at the same height, a mountain range (one step higher, its own darker rock texture, a few
+  large rock formations without rows) separates the rim from the plateau (user); it runs out to the map edges
+  (top/left or right) and keeps at least 4 tiles distance to the valley floor (no double walls).
+- Castle outskirts with forest blocks (map 43): Raised forests get a low stone wall at all south edges; uniform belt
+  width (1-column protrusions create wall stubs). Set layout corrections after the last smoothing (otherwise
+  zipfel_weg undoes them - teleporter ended up on the wall). Dark tree crowns of the template on paths result in
+  grass crenels/tongues: smooth path edges afterwards. Cut out generated archways geometrically on the inside (arch
+  mask per row, not by colour - joints have the same colour). Large structures (castle, gatehouse) only with contact
+  shadow (the silhouette shadow becomes a bar). Forest belt at the bottom: crowns may stick out over the path
+  (otherwise a straight cut edge); check belt trees only against the teleporter field itself (otherwise bare forest
+  floor at the exit). Never double companion motifs nearby; flame animation refills shifted pixels (no holes in the
+  fire).
+  User: Gatehouses you don't enter stay dark inside (no view into the house); ground structure without objects via
+  flat grass blade tufts (PixelLab, matched to the grass tones) stamped directly into the meadow texture - loosely
+  in small groups, only inside the meadow, never under objects; NO clay patches (user: undone).
+- Village by the stream (map 44): If a stream of the template disappears under a path, ours runs through and gets a
+  bridge (course between the bridges with grass banks). Narrow streams without depth levels (stufen=[], otherwise
+  round holes). Side exits: the row above the teleporter (and 1-column protrusions beside it) becomes path, so that
+  the belt front does not lie on the slabs; exits next to the stream with at least 3 columns of forest to the bank
+  (no open meadow strips into nothing). Side belts at least 5 tiles and a second filling pass over the coverage
+  (bare forest floor at the edge). Check objects with their whole image rectangle against their class (bottom two
+  rows, lying ones entirely) - not just the foot row. Huts of the template that land on sand in the layout are put
+  on the nearest grass area (never silently left out); at least one free row in front of the door, not under belt
+  crowns. Trees with glowing runes only if the glow is animated.
+  User corrections: Bridges never on land - the stream runs straight under every bridge, the bridge exactly as wide
+  as the water. Recolour generated huts with a black outline to their own colour (selout), trodden path from the
+  door to the path and short tufts at the base corners (never in front of the door). Shadows on meadow cool (dark
+  green instead of brown-grey) and compact (k4.SCHATTEN per map). The user later discarded ground shading (relief,
+  sunken paths) - do not use large-scale light/dark ground shading.
+- Mud village (user, map 44): Chuchidarumon Village looks muddy but dry and desert-like - no grass, no snow, no
+  swamp (the template was misleading here). Ground: dried clay, dusty sand paths, forest floor dry earth; no grass
+  blades; dome houses of clay with inserted tech parts without snow (user template, PixelLab k44_huette4); acacias
+  and dead trees as on maps 41/42, dry bushes; no grass/moss rocks; scattered decoration of twigs, roots, stones,
+  mushrooms. If the ground type is unclear, ask first.
+- Island with pier (map 45): The pier lies entirely over water and connects to the shore edge (partly on land in
+  the template); close water wedges between the 45-degree shore and the square pier only in the pier columns with
+  planks (no flaps beside the pier). Forest blocks all around with 1 row of land, 2 rows under the front (front
+  never in water); match grass islands next to the forest. Check land objects against the water mask (the shore
+  edge has the same height as the meadow). Floating objects: half-sunken PixelLab sprites, 1 px up-and-down with
+  their own timing, water ring, no shadow, spread over the lake. Turn off the automatic rock tips of the water
+  routine if they look like cones. Small trees (b03) without companions in front of the trunk; barrels etc. "in the
+  trees" placed directly next to a tree, never freely on the meadow.
+- Farmhouse with depth (map 46, user): Generate houses with the Pro generator "from diagonally above" (roof surface,
+  dormers, hip roof) as several candidates; only take candidates entirely in the image. Repair cut-off sides by
+  mirroring the intact side, recessed annexes need their own base down to the ground (otherwise they float);
+  ohne_wall at the house foot (no bright seam). Bridges end as in the template at a landing place, never running
+  long parallel to the shore; under the bridge and 2 rows before/after exactly the bridge columns are water,
+  straight shore edges at both ends (user: otherwise the bridge doesn't fit the water);
+  benches only on grass beside the path. Depth levels in open water (user: "one level deeper", here 3 levels) with
+  wasser_vertieft.MIN_FLAECHE - small level patches (single holes in ponds) are dropped.
+- Mountain with rock rim (map 47): Scale templates with a scale other than 16 px (here 1.25x) to 16-px tiles first.
+  "Ground all around" only for small rock islands, never for the large rim (otherwise paths disappear under the
+  edge); side exits 2 rows under a 24-px front; match 1-column notches/protrusions and checkerboard corners after
+  every smoothing. Place column pairs of the template together (same foot row); banners/columns never on paving;
+  rim rocks without rows and without the same motif nearby; scattered decoration with larger distance to columns/
+  banners; recolour reused sprites with a red outline (map 27) to the cool map palette; the rule check must not push
+  objects onto scattered decoration.
+- Water world with shallow/deep water (map 48): Every platform needs stairs connected to the walkable area - after
+  every layout correction check by flood fill from a teleporter that all platforms and both teleporters are
+  reachable (stairs that lead into a pocket enclosed by deep water count as an error). Cut north stairs into the
+  platform (don't lay them as a sprite on the edge). Depth levels with MIN_FLAECHE and stronger opening
+  (wasser_vertieft.OEFFNEN), otherwise single holes and thin fingers remain. Moving patterns: period x step must
+  divide the frame count (otherwise the loop stutters). Objects on stone slabs ohne_wall; move tiny candle flames
+  only with a small amplitude (<= 1), otherwise they tear apart.
+- Boss arena with gimmicks (map 49): References to the boss via PixelLab objects (motorcycle tracks as
+  semi-transparent ground marks, drawn first, walkable; stage with mirrored pairs to the stair axis). Check
+  generated ground marks (craters, burn marks) for straight cut edges and fray them round; only pure ground marks
+  schattenlos, lying parts (chains, bones, slabs) keep the flat shadow. Purple flames: anim: 'feuer_lila' with
+  flammen_box (otherwise no glow). Always snap the foot of standing objects to the bottom tile edge (also for
+  positions from the template); bare trees and rocks on rock/paving only with contact shadow (the silhouette shadow
+  becomes a bar).
+- Adding terraces afterwards (map 50): If the template shows stairs without a height difference, add continuous
+  terrace edges on the 45-degree grid (user). Then match paving/meadow 2 rows before and after every front and 1
+  tile beside side edges (otherwise paths through the wall, grass over the edge), paving at full width before/behind
+  every stair; recreate meadows of the template that were lost entirely on one level (place trees there again).
+  Side teleporters never directly under two fronts (put the terrace edge under the teleporter). Edge tiles closed
+  afterwards also get the edge height. Search column/bowl pairs beside the paving on a shared foot row and axis
+  (vary the distance).
+- Sanctuary improved (user, map 50): The rock rim all around follows the terraces as a "mountain with ledges" (one
+  step above the terrace beside it, rim steps offset a few rows against the terrace edges; set off earlier at the
+  teleporter, no stacked fronts). Create gates at stairs so wide that the pillars stand outside next to the stairs
+  (you walk underneath), foot one tile below the stair foot; extend the width over the middle part of the beam if
+  necessary. More ground texture as in the template: flat tufts/pebbles/twigs stamped into rock and meadow. Burnt
+  areas: core fully charred, around it a sooty band (texture visible) and a speckled edge; only darken rock fronts,
+  the flat mountain edge stays unburnt; objects in it as newly created charred variants, embers animated.
+- Arena with burn marks (map 51): Burn marks per mark only on the height level of its center and limited to it
+  pixel-exactly (extend into tiles of another height beforehand, otherwise a seam at the edge); stairs, rock fronts
+  and rock rim stay free, char meadow pixels in narrow side edges too (otherwise a green line). Raised plazas need
+  stairs to every adjacent ground area (flood fill); cut north stairs into the plaza. Draw patterns (diamond) as a
+  continuous pixel band on the computed center, not as a tile ring (falls apart into balls). Lanterns/fire bowls as
+  plaza lighting are allowed on the plaza if no ground beside it is free (otherwise light sources are missing);
+  wide gates schattenlos.
+- City under the D-Reaper (maps 52-54): D-Reaper mass as its own ground class (tools/dreaper.py, 45-degree grid,
+  pulsing veins, blocked); in map 54 as a flat, walkable tissue covering (flach=True). Under the mass continue the
+  ground of the neighbouring tiles (otherwise curb or asphalt wedges in the 45-degree corners). Widen buildings from
+  halves only at a facade field without a door (never cut pink shop doors), inserted glass door at the ground (the
+  door reaches down to the foot edge), complete a cut-off base; no magenta seam removal over whole rows on purple
+  facades (makes the foot transparent). Buildings also need a sidewalk row to the road at the sides and back;
+  interrupt flower beds in front of all doors (also side doors). Check trees in the bed in front of a facade only
+  with the foot against the building. Align cars in top view by their front (vertical mirroring doesn't work - take
+  a suitable sprite). Fire/flame animations in a four-beat (feuer runs in a three-beat - use kerzen with
+  flammen_box exactly on the flame pixels). Objects in 2-tile-wide corridors block the corridor (flood fill after
+  every placement); place central objects on an axis without grid snapping (round(22.5) rounds to 22). Pairs with
+  distances in whole tiles from a tile-center axis (mirrored and 1b at the same time). Rock front at the top never
+  directly on a structure: one ground row in between. Regenerate generated diagonal/isometric sprites (camp bed)
+  frontally or in top view.
+- Round structures on the 45-degree grid (user, map 67): Ellipses/circles (arena, grandstand rings) never smooth
+  pixel-exact, but as a stretched octagon on tiles (straight sides + pure 45-degree slopes,
+  max(dx/A, dy/B, (dx+dy)/D)), edges via the tile mask with Gauss 5 px; patterns inside (seat steps) parallel to
+  the edge via diamond distance. On request, match the map palette to a model map (here Server Desert, map 03:
+  sandstone, dune sand, palm belt, marble sprites recoloured).
+  Terrace rings deep enough that at least 3 tiles stay walkable behind every front (ring = front + walking zone;
+  measure at the stairs, user: "not enough room to walk").
+- Companions at the trunk (5d): no 1-tile flowers on the trunk, no flower clumps; companions don't overlap each
+  other.
+- Pairs/axes: Pairs in front of gates/structures exactly mirrored (center and foot), identical objects at the same
+  height; pressure plates, obelisks etc. symmetric to the computed axis.
+- Scattered decoration: never at portals, objects (2 px spacing) or grates; no regular grids (scarecrow grid).
+- Animation: Flags/banners - only the cloth, pole and foot fixed, the motif stays whole (standarte/wimpel); fire
+  without holes; pumps/arms/swings rotate around the real pivot, all linkages follow; screen/LED effects only in the
+  screen area (box), never on housing, cables, test tubes; light glow on the light source, not on the base; smoke
+  only from the opening; crystals sparkle themselves; grey/differently coloured portals rotate (portal_box);
+  gondolas calm (one swing per loop); loop frame 15->0 without a jump (water strokes, foam, ferris wheel, colour
+  patterns).
+- Draw order: Clouds/waves/seagrass never over walls, rocks, piers; floating objects without a ground mound.
+- Water: Foam and levels parallel to the 45-degree coast (wasser_details.RASTER45), no thin level ridges in canals,
+  no rock tips at bridges/teleporters, no foam rings on land; bridge rings only on water.
+- Collision: Stairs/bridges walkable, cracks/void/water blocked; look at the overlay.
