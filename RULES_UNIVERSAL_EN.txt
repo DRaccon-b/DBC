@@ -1,0 +1,348 @@
+PIXEL ART MAP BUILDING RULES
+Universal guidelines for 16x16 top-down maps in classic handheld RPG style
+
+These rules apply to every map and every tileset. Before a map is considered finished, every rule is checked
+one by one.
+
+
+====================================================================================================
+1. GRID AND PLACEMENT
+====================================================================================================
+
+1.1  Everything is aligned to a 16x16 pixel grid.
+1.2  Whenever possible, objects are centered: each object occupies the smallest possible tile block, is
+     horizontally centered in it, and its foot sits flush on the bottom tile edge.
+1.3  Large objects first: place large objects (big trees, buildings, machines, crystals) first, then fill the
+     gaps with small items. Otherwise there is no room left for the large ones.
+1.4  For trees and similar tall objects only the bottom two tile rows must stand on suitable ground.
+1.5  Identical objects that belong together (e.g. a row of machines) stand on the same height or alignment.
+1.6  Pairs in front of gates, buildings or on plazas (statues, banners, lanterns, columns) are exactly
+     mirror-symmetric to the axis of the structure (both center and foot).
+1.7  Compute the exact center of round or symmetric areas (plazas, arenas, rooms) from the area itself, not by
+     eye. Rings, central objects, runes and pairs sit exactly on that axis. If the axis lies on a tile edge,
+     place pairs at whole-tile distances from it.
+1.8  Objects on a room or carpet axis (gate, altar, portal, medallion) sit exactly on the middle of the carpet
+     or frame. This takes precedence over centering in a tile block.
+1.9  Recurring building parts (towers, banners, wall pillars) follow a fixed rhythm: equal distances, symmetric
+     to the main axis. Windows and banners hang centered between two pillars, never on a pillar, and identical
+     wall objects hang at exactly the same height.
+1.10 Placement is checked pixel-exactly: compare each new object against the real image rectangles of all placed
+     objects (keep about 2 px distance), not just against its foot tile.
+
+
+====================================================================================================
+2. COLLISION AND WALKABILITY
+====================================================================================================
+
+2.1  Objects larger than one tile usually have a base in their bottom tile row. The player cannot walk over the
+     base. The upper part can be walked "through" because it is drawn on an overlay layer above the player.
+2.2  Stairs and bridges are walkable. Water, voids, cracks, cliffs and walls are blocked.
+2.3  Every raised area needs stairs to each adjacent walkable area. After every layout change, check with a
+     flood fill from the spawn/teleporter that all intended areas are reachable and that nothing is reachable
+     that should not be (e.g. a pocket enclosed by deep water, or a decorative area behind a wall).
+2.4  Objects placed in narrow corridors (2 tiles wide) can block them - re-check reachability after placing.
+2.5  Decorative border zones (tree belts, voids, scenery outside the playable area) are blocked.
+2.6  Always look at the collision overlay before delivering a map.
+
+
+====================================================================================================
+3. GROUND, EDGES AND PATHS
+====================================================================================================
+
+3.1  All ground edges follow the 16 px grid with 45-degree slopes: grass, sand, earth, plaza, water, mud, snow,
+     paths. No round free-form curves.
+     A good method: rasterize the desired shape onto tiles, blur the tile mask slightly (about 5 px Gaussian) and
+     cut it at 50 %. This produces clean beveled corners.
+3.2  Round structures (arenas, rings, round plazas) are built as stretched octagons on tiles - straight sides plus
+     pure 45-degree slopes - not as smooth ellipses. Patterns inside them (e.g. seat rows) run parallel to the
+     edges.
+3.3  Paths are never just straight and do not have to be continuous: diagonals, natural curves and interruptions
+     are allowed. The edges still follow the 45-degree grid.
+3.4  At stairs and bridges the path runs at the full stair/bridge width for at least 2 rows before and after.
+     No grass strip at a bridge end, no notch in the plateau edge above stairs.
+3.5  Paths in hollows or on terraces get stairs of path width at every height step.
+3.6  No single-tile islands or holes (water, bog, sand patches, depth steps). The 45-degree rounding turns them
+     into dots. Use at least 2-3 tiles or merge them with their neighbours. Re-check this after every smoothing
+     step.
+3.7  Calculations that look at neighbouring pixels (blur, distance, foam) must never wrap around the map edge.
+     Continue the edge instead; otherwise shores or foam appear on the opposite side.
+3.8  Avoid large-scale light/dark shading of the ground (fake relief). Keep ground textures even.
+3.9  Ground texture can be enriched with small flat details (grass tufts, pebbles, twigs) stamped directly into
+     the texture: loosely, in small groups, only inside an area and never under objects. No colour blotches.
+
+
+====================================================================================================
+4. HEIGHTS, CLIFFS AND TERRACES
+====================================================================================================
+
+4.1  South-facing edges of higher ground are real cliff fronts. Side (east/west) edges are shown only as a narrow
+     border (outline plus light shadow), never as a visible side wall of tiles. North edges show no front.
+4.2  One front per height step - no doubled walls. A front never stands directly on another front or on a border
+     without at least one row of ground in between.
+4.3  Narrow ground strips (2 rows or less) under a front, or 1-tile steps beside plateaus, disappear under the
+     front or create wall stubs - merge them with the neighbouring area.
+4.4  Terraces and rings must be deep enough that at least 3 tiles remain walkable behind every front
+     (ring depth = front height + walking zone). Measure it at the stairs.
+4.5  Cliff fronts and walls are stored as blocked in the collision data.
+4.6  Occlusion by height: an object on lower ground never sticks out over a higher plateau beside it - the cliff
+     stands in front and cuts it off. Only if the cliff lies behind the object (north) may the object stand in
+     front of it. Objects whose foot stands on or at the plateau are never cut off.
+4.7  The bottom two tile rows of an object never lie on a cliff, wall or edge. Upper rows may overlap a wall
+     behind them.
+4.8  If a border area and a plateau are at the same height, separate them with a mountain ridge one step higher,
+     with its own darker rock texture and a few large rock formations (not in rows).
+
+
+====================================================================================================
+5. WATER
+====================================================================================================
+
+5.1  Water follows physics. A waterfall needs a source above (pond, stream) and an outflow below (stream, lake).
+     Never just place a waterfall on a wall.
+5.2  If a stream crosses a path, it gets a bridge. If a stream would disappear under a path, it runs through
+     and gets a bridge.
+5.3  Bridges never stand on land. The water runs straight under the bridge, the bridge is exactly as wide as the
+     water, and both ends have straight shore edges. Bridges end at a landing place and never run long and
+     parallel to the shore.
+5.4  Piers lie entirely over water and connect to the shore edge.
+5.5  Narrow streams have no depth steps. Depth steps in open water need a minimum area, otherwise single holes
+     and thin fingers appear.
+5.6  Foam and depth steps run parallel to the 45-degree coastline. No foam rings on land, no rock tips at bridges
+     or spawn points.
+5.7  A rock that stands deeper in the water must look smaller above the surface than the same rock in shallow
+     water. Heights, water levels, light and shadow must be consistent.
+5.8  Buildings stand entirely on land (including back wall and roof), with at least one tile of shore between
+     them and the water. Intended exceptions (e.g. a pavilion at a pond) are marked explicitly.
+5.9  Floating objects in water: half-sunken sprites, a 1 px bob with their own timing, a water ring around them,
+     no shadow, spread out over the water.
+
+
+====================================================================================================
+6. OBJECTS: STYLE AND SOURCES
+====================================================================================================
+
+6.1  Objects are drawn in a straight frontal view, not diagonal or isometric. Buildings show their roof surface
+     and ridge slightly from above (never a flat facade only).
+6.2  Light comes from the top left.
+6.3  Reuse before creating: first check whether existing objects fit. Only create new ones if there are too few.
+6.4  New objects are made with the sprite generator, not painted by code. Repairs to generated sprites (edges,
+     stray pixels, recolouring) are allowed.
+6.5  For important single objects (bridges, landmarks, key buildings) generate several candidates and let the
+     project owner choose.
+6.6  Never scale sprites down. If a smaller size is needed, generate the object directly at the target size.
+     Shrunk sprites look coarse.
+6.7  Recolour generated sprites whose colours do not fit the map: stone, roof and wood are mapped to the map
+     palette by brightness. Glowing parts, windows and cloth keep their colour.
+6.8  Check every sprite (generated or reused) for cut edges: bright material without a dark outline at the image
+     border means it was cut off. Repair it (complete the shape, add the outline) instead of using it cut off.
+     Also remove background remnants (e.g. magenta) and stray pixels.
+6.9  Generated buildings must be complete: roof with all corners, both side walls, base. If a good building does
+     not fit its area, adapt the map (move areas or streets), not the building.
+6.10 Too-tall generated high-rises are shortened by whole storeys (cut on a storey boundary).
+6.11 Never place a sprite with a built-in background (a piece of wall or floor tiles) freely on the ground.
+6.12 Do not copy protected designs. References are made through colours, number and arrangement, never through
+     faithful crests, logos or symbols.
+6.13 Prefer the tree species and object style of the map. New species only if they fit the style.
+6.14 If an object is basically good but has flaws, repair it instead of replacing it.
+
+
+====================================================================================================
+7. OBJECTS: COMPOSITION AND DECORATION
+====================================================================================================
+
+7.1  Single trees need companions: either another tree plus 1-2 fitting objects (preferably two tiles tall, one
+     of them covering the tree's base), or 2-3 objects that follow this rule.
+7.2  Companions at the trunk (not for forest edges):
+     - In front of the trunk only objects 2 tiles tall. They stand one tile lower than the tree, so only their top
+       tile covers the trunk.
+     - Behind the leaves, rocks may stand one row higher; the crown partly covers them.
+     - Nothing at trunk height: no free decoration in the trunk row and directly above/below it, one tile left
+       and right.
+     - Companions of one tree do not overlap each other. No small flowers on the trunk, no flower clumps.
+     - Vary: sometimes in front of the trunk, sometimes behind the leaves, sometimes both.
+     - Dead trees without a crown get nothing "behind the leaves".
+7.3  Embedding: trees, rocks, crystals and similar objects get small tufts or flowers at the corners of their base
+     so they sit in the ground. Use snow variants in snow, dry variants in deserts.
+7.4  No rows: decoration is never placed in rows (also not bush-tree-bush). Irregular, with gaps, rather less than
+     more. No regular grids.
+7.5  No repetition: identical decoration motifs never stand next to each other.
+7.6  Small clutter stays subtle: rather scattered leaves, petals, twigs and a few tufts than full areas.
+7.7  Objects do not touch or overlap unintentionally. Intended covering only for companions in front of a base.
+7.8  Nothing on paths or paving with its foot. Exceptions: fountains or monuments in the middle of plazas, flat
+     leaves.
+7.9  Nothing on wall tops, cliff edges, platform edges or guidance strips - check the whole image rectangle of the
+     object, not just its foot.
+7.10 Spawn points, teleporters and exits stay free (including flanking objects). No large objects or tree crowns
+     over them.
+7.11 Keep at least two rows free in front of stair and bridge exits and in front of every door.
+7.12 Decoration patches around objects (sand around palms on a lawn, earth patches) never touch paths or
+     sidewalks; they keep a few pixels of distance.
+7.13 Ruins: in decayed places columns, candelabras etc. are reduced and lie broken on the ground instead of
+     standing intact in rows.
+7.14 Rooms get a recognisable function (library, throne room, dining hall, ritual hall) instead of uniform rows of
+     columns. Small items never lie on or directly next to carpets.
+7.15 Benches and similar furniture sparingly: at most one per place, or one mirrored pair at a central object.
+7.16 Integrate new objects into the ground so they don't look stuck on: a forecourt in building width with a path
+     on the axis, ring paving around fountains, a terrace under cafe tables, a base plaza under sculptures.
+7.17 Small objects scattered "in the trees" (barrels, crates) are placed directly next to a tree, never freely on
+     the meadow.
+
+
+====================================================================================================
+8. BUILDINGS, WALLS AND GATES
+====================================================================================================
+
+8.1  Walls are solid: a cover on top (cover slabs with light and shadow edge), a wall face in front with a shadow
+     joint under the cover, a foot edge and a ground shadow. The cover has the same width everywhere, also at
+     steps.
+8.2  Walls, roofs and facades stand in front of objects next to them on the ground and cut them off.
+8.3  Objects deliberately standing behind a building are marked as "behind" and drawn before the building.
+8.4  Every door has path or sidewalk in front of it, on the door axis. Flower beds are interrupted in front of all
+     doors. Buildings need a sidewalk row on every side that faces a road.
+8.5  Wall passages, paths/piers and carpets through them have the same width and lie on the same axis.
+8.6  Gates, arches and portals without a door have a transparent passage: the ground runs visibly through. Gate
+     buildings you cannot enter stay dark inside.
+8.7  Double-winged gates at stairs are split: one wing left and right at the foot of the stairs; the pillars stand
+     outside the stair width so the player walks underneath.
+8.8  Caves, gates and similar structures in a cliff get a tree or bush left and right as a transition to the wall.
+8.9  Wall objects (windows, banners, pictures, torches) hang freely on the wall surface at original size, with
+     distance to the wall top and above the base ledge, without ground shadow.
+8.10 Large structures (castles, gatehouses, wide bridges) get only a contact shadow - a full silhouette shadow
+     turns into an ugly bar.
+
+
+====================================================================================================
+9. CITY MAPS
+====================================================================================================
+
+9.1  Cars face their driving direction - check the front/headlights of each sprite, don't rely on mirroring.
+     Cars seen from above cannot be mirrored vertically; use a fitting sprite.
+9.2  Trees on narrow green strips stand on the vertical middle of the strip.
+9.3  Objects on sidewalks, paving and asphalt have hard edges - no ground texture is blended onto their foot.
+9.4  Building fronts never touch a road, forest or lawn directly - there is always a sidewalk row or path.
+9.5  Shop rows may deliberately butt against each other.
+9.6  Zebra crossings consist only of whole stripes. Manhole covers never on zebra crossings.
+9.7  Street ends without an exit end with a visible sidewalk/curb row.
+9.8  Lanterns and furniture never stand in the exits of stairs and bridges.
+9.9  Bridges over roads are shown in top view as in reality: straight stairs on the sidewalks, pillars at the road
+     edge - never stilts in the middle of the road; between zebra crossings, never on them.
+9.10 Lower tracks and similar sunken areas are separate height levels with a visible front only on their south
+     edge; crossings are exactly as wide as the paths and walkable.
+9.11 Keep the map lively without blocking it: put technical scenery (masts, signals, vehicles) into areas that
+     are blocked anyway; keep ground life flat and walkable.
+
+
+====================================================================================================
+10. MAP BORDERS
+====================================================================================================
+
+10.1 A map never ends directly in nothing, fog or the image edge. Extend it by a few tiles all around and enclose
+     it with a dense, blocked border (tree belt, mountains or similar). Close gaps in the border with bushes so no
+     bare ground shows.
+10.2 Fog and similar effects lie only at the very outside, on top of the border.
+10.3 Exits run at full path or road width through the border to the teleporter at the new edge; the teleporter
+     sits centered in the path.
+10.4 Border tree crowns never stick out over the playable city area, doors or street ends. Side borders are at
+     least 5 tiles deep.
+10.5 Place the border after trees and furniture, never over their feet or over teleporters.
+10.6 Crowns and objects are not cut off at the map edge.
+
+
+====================================================================================================
+11. SHADOWS
+====================================================================================================
+
+11.1 Shadows lie only on the ground. Light comes from the top left.
+11.2 Shadows never extend over edges (cliffs, walls, water) or over other objects.
+11.3 A shadow only falls on the height level on which the object's foot stands.
+11.4 The contact shadow lies directly at the foot and follows its real shape - no horizontal bar under the object.
+11.5 The cast shadow is the silhouette of the object, laid diagonally to the bottom right and squashed to about
+     half, so arms, crowns and posts stay recognisable.
+11.6 Everything drawn after the shadow at the foot (sand drift, tufts) is shaded too - never paint bright over the
+     shadow.
+11.7 Lying objects (branches, bones, logs) cast a flat shadow over their whole shape, slightly offset to the
+     bottom right.
+11.8 Small plants, and trees on paving or in border belts, get only a contact shadow.
+11.9 Shadow colour fits the ground (e.g. dark green on grass, warm brown in deserts).
+11.10 Floating objects have no ground shadow.
+
+
+====================================================================================================
+12. ANIMATION
+====================================================================================================
+
+12.1 Animate only what really moves: water, fire, plants in the wind, glowing lights, machines, cloth. Never
+     stones or stone surfaces.
+12.2 Each animation uses at most 4 frames. The loop from the last frame back to the first has no jump; moving
+     patterns must divide evenly into the frame count.
+12.3 Everything with flame, embers or glow is animated. Flames themselves move (flicker, stretch) - not only the
+     brightness - and have no holes.
+12.4 Waving things (flags, banners, cloth): only the cloth moves. Pole, mast and stand stay completely still, and
+     the motif on the cloth stays intact.
+12.5 Swinging things (swings, rocking toys, balloons, gondolas) tilt as a whole around their fixed pivot - the
+     sprite is never bent or sheared.
+12.6 Running machines: smoke rises exactly from the openings and drifts with the wind, lamps and displays pulse,
+     the housing shakes by 1 px - feet and cables stay fixed. Mirrored objects get mirrored animation points.
+12.7 Screen and LED effects stay inside the screen area, never on housings or cables.
+12.8 Glow only for real light sources (lamps, fire, crystals), placed on the light source itself, not on its
+     base. Clocks and bright walls never glow. Partial animations change only exactly that part.
+12.9 Portals rotate their swirl; crystals sparkle themselves.
+12.10 Floating objects bob by 1 px with their own timing.
+12.11 After exporting an animated preview, check that every animated object really moves.
+12.12 A preview GIF for sharing stays below about 10 MB and uses one shared palette so surfaces don't flicker.
+
+
+====================================================================================================
+13. DRAW ORDER AND EFFECTS
+====================================================================================================
+
+13.1 Every effect drawn over a surface (foam, surf, waves, reflections, fog, snow, particles) covers only what
+     physically lies beneath it. Whatever sticks out (rock tips, posts, piers, plants, objects) lies on top.
+13.2 After every new or changed effect, look zoomed in at all places where it meets rocks or objects - in the
+     still image and in at least three animation frames.
+13.3 Clouds, waves and seagrass are never drawn over walls, rocks or piers.
+13.4 Ground marks (tracks, craters, burn marks) are drawn first, have no shadow and have frayed, not straight,
+     edges.
+13.5 Burnt areas: charred core, a sooty band around it with the texture still visible, and a speckled edge. They
+     stay on their own height level and never cover stairs or cliff fronts.
+13.6 Views into other places (cracks, windows) show a correctly scaled excerpt of that place, animated, with the
+     crack edge on the 45-degree grid.
+13.7 Floating objects keep a distance from platforms and cracks; a surreal effect comes from motifs, shimmer and
+     afterimages.
+
+
+====================================================================================================
+14. TILESETS
+====================================================================================================
+
+14.1 A static tileset contains everything. An animated tileset contains only the animated parts, at exactly the
+     same position as in the static one, with the frames stacked.
+14.2 Tilesets are cleanly grouped like classic handheld tilesets: surfaces, edges, inner corners, objects.
+14.3 Ground transitions are combinable corner tiles with clean edges.
+14.4 Objects in an object sheet each occupy their own tile block, at original size, centered, foot on the bottom
+     tile edge.
+
+
+====================================================================================================
+15. WORKFLOW
+====================================================================================================
+
+15.1 Stairs and transitions are checked and improved three times: zoomed in, pixel by pixel - connection at top
+     and bottom, side walls, edges, path width matching the stairs, no gaps or stray pixels.
+15.2 Show changes first as a preview image (crop). Export animations and packages only when the result is approved.
+15.3 If a request is ambiguous, ask briefly which variant is meant; otherwise implement without hesitation.
+15.4 Save and version every change.
+
+
+====================================================================================================
+16. FINAL CHECK (MANDATORY)
+====================================================================================================
+
+When a map seems finished, check it completely once more for pixel errors and logic errors - using zoomed-in
+crops, not only the overall view:
+
+- Physics and realism: heights, water levels, light and shadows are consistent with each other.
+- Draw order: effects only cover what lies beneath them (see section 13).
+- Occlusion: lower objects are cut off by higher ground and buildings beside them, never the other way round.
+- Collision: walkable/blocked areas are correct and all intended areas are reachable (flood fill).
+- Every rule in this document has been checked one by one.
